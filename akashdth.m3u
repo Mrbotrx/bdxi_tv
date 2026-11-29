@@ -2,11 +2,11 @@
 ######################################################################
 #                   📡 IPTV PLAYLIST - ALL m3u8 STREAMS
 ######################################################################
-# 📺 Total Channels : 59
-# 📊 Total Streams  : 59
+# 📺 Total Channels : 58
+# 📊 Total Streams  : 58
 # 🔥 ALL m3u8 links found in API
 ######################################################################
-# 🕒 Updated : 11:58 PM | 28-Nov-2026
+# 🕒 Updated : 05:45 AM | 29-Nov-2026
 ######################################################################
 
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1784629064327.png" group-title="News",Somoy TV
@@ -101,9 +101,6 @@ https://nomawnoijl.gpcdn.net/akash/crazy_ex/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1770380601958.png" group-title="Sports",Sports Range
 https://nomawnoijl.gpcdn.net/akash/sportrange/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1795333730343.png" group-title="News",ATN News
-https://owrcovcrpy.gpcdn.net/bpk-tv/1706/output/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1739906659479.png" group-title="Entertainment",Sony AATH
 https://owrcovcrpy.gpcdn.net/bpk-tv/1732/output/index.m3u8
