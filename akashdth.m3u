@@ -2,11 +2,11 @@
 ######################################################################
 #                   📡 IPTV PLAYLIST - ALL m3u8 STREAMS
 ######################################################################
-# 📺 Total Channels : 55
-# 📊 Total Streams  : 55
+# 📺 Total Channels : 56
+# 📊 Total Streams  : 56
 # 🔥 ALL m3u8 links found in API
 ######################################################################
-# 🕒 Updated : 08:52 AM | 07-Dec-2026
+# 🕒 Updated : 10:19 PM | 07-Dec-2026
 ######################################################################
 
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1784629064327.png" group-title="News",Somoy TV
@@ -63,7 +63,7 @@ https://owrcovcrpy.gpcdn.net/bpk-tv/1719/output/index.m3u8
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1745304841482.png" group-title="Sports",Ten Cricket
 https://owrcovcrpy.gpcdn.net/bpk-tv/1727/output/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1796257669433.png" group-title="Sports",Sony Sports TEN 5
+#EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1796639806776.png" group-title="Sports",Sony Sports TEN 5
 https://owrcovcrpy.gpcdn.net/bpk-tv/1717/output/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1770186306600.png" group-title="News",DBC News HD
@@ -173,4 +173,7 @@ https://owrcovcrpy.gpcdn.net/bpk-tv/1711/output/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1792397431962.png" group-title="Infotainment",Discovery ID
 https://owrcovcrpy.gpcdn.net/bpk-tv/1725/output/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1796637184560.png" group-title="Infotainment",Program Promo
+https://7lsc33jopp.gpcdn.net/bpk-tv/1720/output/index.m3u8
 
