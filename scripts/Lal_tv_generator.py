@@ -1,15 +1,16 @@
 import os
 import re
 import requests
+
 from datetime import datetime, timezone
-from urllib.parse import urljoin, urlencode, quote
+from urllib.parse import urljoin, quote, urlencode
 
 # ==========================================
-# LAL TV ADVANCED IPTV PLAYLIST GENERATOR
+# LAL TV ADVANCED IPTV PLAYLIST
 # MADE BY: KALLYAN BISWAS
 # ==========================================
 
-API_URL = "https://bdixbd.net/watch/list"
+API_URL = os.getenv("LAL_TV_API_URL", "").strip()
 
 OUTPUT_FILE = "Lal/kb/IPTVLINKS/lol.m3u"
 
@@ -26,15 +27,12 @@ VIDEO = (
 )
 
 FACEBOOK = "https://www.facebook.com/kallyan.biswas.29"
-
 TELEGRAM = "https://t.me/iptvlinksm3u8"
-
 TELEGRAM_GROUP = "https://t.me/+3jQXyzee8EBiMjE1"
-
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0",
-    "Accept": "application/json",
+    "Accept": "application/json"
 }
 
 
@@ -44,7 +42,10 @@ HEADERS = {
 
 def fetch_api():
 
-    print("[INFO] Connecting to API...")
+    if not API_URL:
+        raise RuntimeError("LAL_TV_API_URL Secret Missing")
+
+    print("[INFO] Connecting to private API...")
 
     response = requests.get(
         API_URL,
@@ -62,27 +63,12 @@ def fetch_api():
 
 
 # ==========================================
-# FIND CHANNEL LIST
+# FIND CHANNELS
 # ==========================================
 
 def find_channels(data):
 
-    if isinstance(data, list):
-
-        if data and all(
-            isinstance(x, dict) and "id" in x
-            for x in data
-        ):
-            return data
-
-        for item in data:
-
-            result = find_channels(item)
-
-            if result:
-                return result
-
-    elif isinstance(data, dict):
+    if isinstance(data, dict):
 
         channels = data.get("channels")
 
@@ -98,6 +84,21 @@ def find_channels(data):
                 if result:
                     return result
 
+    elif isinstance(data, list):
+
+        if data and all(
+            isinstance(x, dict) and "id" in x
+            for x in data
+        ):
+            return data
+
+        for item in data:
+
+            result = find_channels(item)
+
+            if result:
+                return result
+
     return []
 
 
@@ -107,7 +108,6 @@ def find_channels(data):
 
 def find_token(data):
 
-    # GitHub repository variable/secret fallback
     token = os.getenv("PLAY_TOKEN", "").strip()
 
     if token:
@@ -115,16 +115,16 @@ def find_token(data):
 
     if isinstance(data, dict):
 
-        token = data.get("token")
+        value = data.get("token")
 
-        if isinstance(token, str) and token.strip():
-            return token.strip()
+        if isinstance(value, str) and value.strip():
+            return value.strip()
 
-        for value in data.values():
+        for item in data.values():
 
-            if isinstance(value, (dict, list)):
+            if isinstance(item, (dict, list)):
 
-                result = find_token(value)
+                result = find_token(item)
 
                 if result:
                     return result
@@ -149,30 +149,11 @@ def clean_text(value):
 
     value = str(value or "").strip()
 
-    value = re.sub(r"[\r\n\t]+", " ", value)
-
-    return value
+    return re.sub(r"[\r\n\t]+", " ", value)
 
 
 # ==========================================
-# BUILD CHANNEL URL
-# ==========================================
-
-def build_stream_url(channel_id, token):
-
-    channel_id = quote(str(channel_id), safe="")
-
-    endpoint = f"{BASE_URL}/play/{channel_id}/web.m3u8"
-
-    params = urlencode({
-        "token": token
-    })
-
-    return f"{endpoint}?{params}"
-
-
-# ==========================================
-# BUILD LOGO URL
+# LOGO URL
 # ==========================================
 
 def build_logo(path):
@@ -180,20 +161,19 @@ def build_logo(path):
     if not path:
         return ""
 
-    if path.startswith("http://") or path.startswith("https://"):
+    if path.startswith(("http://", "https://")):
         return path
 
     return urljoin(BASE_URL + "/", path.lstrip("/"))
 
 
 # ==========================================
-# PROCESS CHANNELS
+# PROCESS ONLINE CHANNELS
 # ==========================================
 
-def process_channels(channels, token):
+def process_channels(channels):
 
     result = []
-
     seen = set()
 
     for channel in channels:
@@ -201,22 +181,20 @@ def process_channels(channels, token):
         if not isinstance(channel, dict):
             continue
 
-        channel_id = clean_text(channel.get("id"))
+        # ONLY API ONLINE CHANNELS
+        if channel.get("online") is not True:
+            continue
 
+        channel_id = clean_text(channel.get("id"))
         name = clean_text(channel.get("name"))
 
         group = clean_text(
-            channel.get("group", "Others")
+            channel.get("group") or "Others"
         )
 
         logo = build_logo(channel.get("logo"))
 
-        online = channel.get("online")
-
         if not channel_id or not name:
-            continue
-
-        if online is not True:
             continue
 
         if channel_id in seen:
@@ -224,24 +202,18 @@ def process_channels(channels, token):
 
         seen.add(channel_id)
 
-        stream_url = build_stream_url(
-            channel_id,
-            token
-        )
-
         result.append({
             "id": channel_id,
             "name": name,
-            "group": group or "Others",
-            "logo": logo,
-            "url": stream_url
+            "group": group,
+            "logo": logo
         })
 
     return result
 
 
 # ==========================================
-# GENERATE M3U
+# GENERATE PLAYLIST
 # ==========================================
 
 def generate_playlist(channels):
@@ -249,47 +221,58 @@ def generate_playlist(channels):
     now = datetime.now(timezone.utc)
 
     lines = [
+
         "#EXTM3U",
         "#EXTENC:UTF-8",
+
         "# ==================================",
         "# LAL TV ADVANCED IPTV PLAYLIST",
         "# MADE BY: KALLYAN BISWAS",
         "# ==================================",
+
         f"#TOTAL CHANNELS: {len(channels) + 1}",
+
         f"#LAST UPDATE: {now.strftime('%Y-%m-%d %H:%M UTC')}",
+
         f"#FACEBOOK: {FACEBOOK}",
         f"#TELEGRAM: {TELEGRAM}",
         f"#TELEGRAM GROUP: {TELEGRAM_GROUP}",
+
         "#STATUS: AUTO UPDATED",
-        "",
+        "#SOURCE: PRIVATE",
+        "#FILTER: ONLINE ONLY",
+
+        ""
     ]
 
-    # Permanent IPTV LINKS channel
+    # PERMANENT IPTV LINKS
 
     lines.extend([
-        f'#EXTINF:-1 tvg-id="" tvg-name="IPTV LINKS" '
-        f'tvg-logo="{LOGO}" group-title="IPTV LINKS",IPTV LINKS',
+
+        f'#EXTINF:-1 tvg-id="" '
+        f'tvg-name="IPTV LINKS" '
+        f'tvg-logo="{LOGO}" '
+        f'group-title="IPTV LINKS",IPTV LINKS',
+
         VIDEO,
         ""
+
     ])
 
-    # API Channels
+    # CHANNEL ENTRIES
+    # Playback URLs intentionally omitted until an
+    # authorized playback URL integration is configured.
 
     for channel in channels:
 
-        name = channel["name"]
-        group = channel["group"]
-        logo = channel["logo"]
-        url = channel["url"]
-
         lines.append(
-            f'#EXTINF:-1 tvg-id="{channel["id"]}" '
-            f'tvg-name="{name}" '
-            f'tvg-logo="{logo}" '
-            f'group-title="{group}",{name}'
+            f'#EXTINF:-1 '
+            f'tvg-id="{channel["id"]}" '
+            f'tvg-name="{channel["name"]}" '
+            f'tvg-logo="{channel["logo"]}" '
+            f'group-title="{channel["group"]}",'
+            f'{channel["name"]}'
         )
-
-        lines.append(url)
 
         lines.append("")
 
@@ -315,7 +298,7 @@ def save_playlist(content):
 
         file.write(content)
 
-    print("[SUCCESS] Playlist Saved:", OUTPUT_FILE)
+    print("[SUCCESS] Playlist Saved")
 
 
 # ==========================================
@@ -324,62 +307,34 @@ def save_playlist(content):
 
 def main():
 
-    try:
+    print("==================================")
+    print("LAL TV PLAYLIST GENERATOR")
+    print("MADE BY: KALLYAN BISWAS")
+    print("==================================")
 
-        data = fetch_api()
+    data = fetch_api()
 
-        channels = find_channels(data)
+    channels = find_channels(data)
 
-        print("[INFO] API Channels Found:", len(channels))
+    if not channels:
+        raise RuntimeError("No channels found")
 
-        if not channels:
+    online = process_channels(channels)
 
-            raise RuntimeError(
-                "No channels found in API response. "
-                "Check API JSON structure."
-            )
+    print("[INFO] API Channels:", len(channels))
+    print("[INFO] Online Channels:", len(online))
 
-        token = find_token(data)
+    if not online:
+        raise RuntimeError("No online channels found")
 
-        if not token:
+    playlist = generate_playlist(online)
 
-            raise RuntimeError(
-                "Playback token missing. "
-                "Set PLAY_TOKEN after obtaining a valid token."
-            )
+    save_playlist(playlist)
 
-        print("[SUCCESS] Playback token found")
-
-        processed = process_channels(
-            channels,
-            token
-        )
-
-        print(
-            "[INFO] Online Channels:",
-            len(processed)
-        )
-
-        if not processed:
-
-            raise RuntimeError(
-                "No online channels found."
-            )
-
-        playlist = generate_playlist(processed)
-
-        save_playlist(playlist)
-
-        print("==================================")
-        print("LAL TV PLAYLIST GENERATION SUCCESS")
-        print("TOTAL CHANNELS:", len(processed) + 1)
-        print("==================================")
-
-    except Exception as error:
-
-        print("[ERROR]", str(error))
-
-        raise
+    print("==================================")
+    print("PLAYLIST GENERATION COMPLETE")
+    print("ONLINE CHANNELS:", len(online))
+    print("==================================")
 
 
 if __name__ == "__main__":
