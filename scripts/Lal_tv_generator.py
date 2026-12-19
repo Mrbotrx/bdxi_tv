@@ -35,17 +35,15 @@ TELEGRAM_GROUP = "https://t.me/+3jQXyzee8EBiMjE1"
 
 
 # ==========================================
-# ADVANCED SPEED SETTINGS
+# NORMAL FAST SETTINGS
 # ==========================================
 
-MAX_RESPONSE_TIME = 5.0
+MAX_RESPONSE_TIME = 10.0
 
-CONNECT_TIMEOUT = 5
-READ_TIMEOUT = 8
+CONNECT_TIMEOUT = 7
+READ_TIMEOUT = 12
 
-MAX_WORKERS = 20
-
-MIN_STREAM_SIZE = 1
+MAX_WORKERS = 15
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0",
@@ -215,11 +213,14 @@ def is_online(channel):
 
     value = channel.get("online")
 
-    return value is True or str(value).lower() == "true"
+    return (
+        value is True
+        or str(value).lower() == "true"
+    )
 
 
 # ==========================================
-# CHECK STREAM WORKING + SPEED
+# CHECK WORKING + NORMAL FAST
 # ==========================================
 
 def check_stream(channel):
@@ -230,7 +231,7 @@ def check_stream(channel):
 
     try:
 
-        response = requests.get(
+        with requests.get(
             url,
             headers=HEADERS,
             timeout=(
@@ -239,36 +240,28 @@ def check_stream(channel):
             ),
             stream=True,
             allow_redirects=True
-        )
+        ) as response:
 
-        elapsed = time.perf_counter() - start_time
+            elapsed = time.perf_counter() - start_time
 
-        status = response.status_code
+            if response.status_code not in (200, 206):
 
-        if status not in (200, 206):
+                print(
+                    f"[FAILED] {channel['name']} "
+                    f"| HTTP {response.status_code}"
+                )
 
-            response.close()
+                return None
 
-            print(
-                f"[FAILED] {channel['name']} "
-                f"| HTTP {status}"
-            )
+            content = response.raw.read(8192)
 
-            return None
-
-        # Read a small part of the playlist.
-        content = response.raw.read(8192)
-
-        content_type = response.headers.get(
-            "Content-Type", ""
-        ).lower()
-
-        response.close()
+            content_type = response.headers.get(
+                "Content-Type", ""
+            ).lower()
 
         if not content:
             return None
 
-        # Validate HLS playlist.
         text = content.decode(
             "utf-8",
             errors="ignore"
@@ -282,12 +275,12 @@ def check_stream(channel):
         if not is_m3u8:
 
             print(
-                f"[INVALID] {channel['name']} "
-                f"| Not M3U8"
+                f"[INVALID] {channel['name']}"
             )
 
             return None
 
+        # Normal fast filter
         if elapsed > MAX_RESPONSE_TIME:
 
             print(
@@ -300,8 +293,7 @@ def check_stream(channel):
         channel["response_time"] = elapsed
 
         print(
-            f"[WORKING + FAST] "
-            f"{channel['name']} "
+            f"[WORKING] {channel['name']} "
             f"| {elapsed:.2f}s"
         )
 
@@ -327,7 +319,7 @@ def check_stream(channel):
 
 
 # ==========================================
-# PROCESS API CHANNELS
+# PROCESS CHANNELS
 # ==========================================
 
 def process_channels(channels, token):
@@ -376,18 +368,13 @@ def process_channels(channels, token):
         result.append({
 
             "id": channel_id,
-
             "name": name,
-
             "group": group,
-
             "logo": logo,
-
             "url": stream_url
 
         })
 
-    print()
     print("[INFO] API CHANNELS:", len(channels))
     print("[INFO] ONLINE CHANNELS:", len(result))
 
@@ -395,41 +382,32 @@ def process_channels(channels, token):
 
 
 # ==========================================
-# ADVANCED WORKING + FAST FILTER
+# WORKING + FAST FILTER
 # ==========================================
 
 def filter_fast_channels(channels):
 
     print()
     print("===================================")
-    print("WORKING + FAST CHANNEL SCANNER")
+    print("WORKING + NORMAL FAST SCANNER")
     print("===================================")
 
     working_channels = []
 
     total = len(channels)
 
-    print("[INFO] Testing:", total)
-    print("[INFO] Maximum Speed:", MAX_RESPONSE_TIME, "Seconds")
-    print("[INFO] Workers:", MAX_WORKERS)
-
     with ThreadPoolExecutor(
         max_workers=MAX_WORKERS
     ) as executor:
 
-        futures = {
-
-            executor.submit(check_stream, channel): channel
-
+        futures = [
+            executor.submit(check_stream, channel)
             for channel in channels
+        ]
 
-        }
-
-        completed = 0
-
-        for future in as_completed(futures):
-
-            completed += 1
+        for index, future in enumerate(
+            as_completed(futures), 1
+        ):
 
             result = future.result()
 
@@ -437,11 +415,11 @@ def filter_fast_channels(channels):
                 working_channels.append(result)
 
             print(
-                f"[PROGRESS] {completed}/{total} "
+                f"[PROGRESS] {index}/{total} "
                 f"| Working: {len(working_channels)}"
             )
 
-    # Fastest channels first.
+    # Fastest first, without requiring super-fast speed.
     working_channels.sort(
         key=lambda x: x["response_time"]
     )
@@ -478,16 +456,13 @@ def generate_playlist(channels):
         f"#LAST UPDATE: {now.strftime('%Y-%m-%d %H:%M UTC')}",
 
         f"#FACEBOOK: {FACEBOOK}",
-
         f"#TELEGRAM: {TELEGRAM}",
-
         f"#TELEGRAM GROUP: {TELEGRAM_GROUP}",
 
         "#STATUS: AUTO UPDATED",
-
         "#SOURCE: PRIVATE",
 
-        "#FILTER: WORKING + FAST ONLY",
+        "#FILTER: WORKING + NORMAL FAST ONLY",
 
         f"#MAX RESPONSE TIME: {MAX_RESPONSE_TIME}s",
 
@@ -496,9 +471,7 @@ def generate_playlist(channels):
         ""
     ]
 
-    # ======================================
     # PERMANENT IPTV LINKS
-    # ======================================
 
     lines.extend([
 
@@ -512,9 +485,7 @@ def generate_playlist(channels):
         ""
     ])
 
-    # ======================================
-    # FAST WORKING CHANNELS
-    # ======================================
+    # API CHANNELS
 
     for channel in channels:
 
@@ -555,7 +526,6 @@ def save_playlist(content):
 
         file.write(content)
 
-    print()
     print("[SUCCESS] Playlist Saved:", OUTPUT_FILE)
 
 
@@ -570,22 +540,18 @@ def main():
     print("MADE BY: KALLYAN BISWAS")
     print("===================================")
 
-    # STEP 1: API
     data = fetch_api()
 
-    # STEP 2: Find channels
     channels = find_channels(data)
 
     if not channels:
         raise RuntimeError("No API channels found")
 
-    # STEP 3: Find token
     token = find_token(data)
 
     if not token:
         raise RuntimeError("Playback token missing")
 
-    # STEP 4: Online filter
     online_channels = process_channels(
         channels,
         token
@@ -594,37 +560,30 @@ def main():
     if not online_channels:
         raise RuntimeError("No online channels found")
 
-    # STEP 5: Working + Fast filter
     fast_channels = filter_fast_channels(
         online_channels
     )
 
     if not fast_channels:
         raise RuntimeError(
-            "No working and fast channels found. "
-            "Old playlist was not overwritten."
+            "No working channels found. "
+            "Previous playlist preserved."
         )
 
-    # STEP 6: Generate playlist
     playlist = generate_playlist(
         fast_channels
     )
 
-    # STEP 7: Save
     save_playlist(playlist)
 
-    # FINAL REPORT
     print()
     print("===================================")
     print("PLAYLIST GENERATION SUCCESS")
     print("===================================")
 
     print("API CHANNELS:", len(channels))
-
     print("ONLINE CHANNELS:", len(online_channels))
-
     print("WORKING + FAST:", len(fast_channels))
-
     print("TOTAL CHANNELS:", len(fast_channels) + 1)
 
     print(
