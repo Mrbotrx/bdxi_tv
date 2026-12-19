@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTENC:UTF-8
+# ==================================
+# LAL TV ADVANCED IPTV PLAYLIST
+# MADE BY: KALLYAN BISWAS
+# ==================================
+#TOTAL CHANNELS: 1
+#LAST UPDATE: 2026-12-19 21:53 UTC
+#FACEBOOK: https://www.facebook.com/kallyan.biswas.29
+#TELEGRAM: https://t.me/iptvlinksm3u8
+#TELEGRAM GROUP: https://t.me/+3jQXyzee8EBiMjE1
+#STATUS: AUTO UPDATED
+
+#EXTINF:-1 tvg-id="" tvg-name="IPTV LINKS" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="IPTV LINKS",IPTV LINKS
+https://github.com/Mrbotrx/Mrbotrx/raw/refs/heads/main/IPTV_LINKS_VIDEO.mp4
