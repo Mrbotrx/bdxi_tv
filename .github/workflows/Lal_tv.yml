@@ -1,51 +1,45 @@
-name: LAL TV Auto Generator
+name: LAL TV AUTO PLAYLIST
 
 on:
   workflow_dispatch:
 
   schedule:
-    - cron: "34 */2 * * *"
+    - cron: '34 */2 * * *'
 
 permissions:
   contents: write
-
-concurrency:
-  group: lal-tv-generator
-  cancel-in-progress: false
 
 jobs:
   generate:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout
+
+      - name: Checkout Repository
         uses: actions/checkout@v4
 
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: '3.11'
 
       - name: Install Requirements
         run: |
+          python -m pip install --upgrade pip
           pip install requests
 
       - name: Generate Playlist
-        env:
-          AUTHORIZED_STREAM_MAP: ${{ secrets.AUTHORIZED_STREAM_MAP }}
         run: |
           python scripts/Lal_tv_generator.py
 
-      - name: Commit and Push
+      - name: Commit Playlist
         run: |
           git config user.name "LAL TV BOT"
           git config user.email "actions@github.com"
 
           git add Lal/kb/IPTVLINKS/lol.m3u
 
-          if ! git diff --cached --quiet; then
-            git commit -m "Auto update LAL TV playlist"
-            git push
-          else
-            echo "No changes detected"
-          fi
+          git diff --cached --quiet || \
+            git commit -m "Update LAL TV Playlist"
+
+          git push
