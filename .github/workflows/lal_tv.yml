@@ -29,6 +29,7 @@ jobs:
       - name: Generate Playlist
         env:
           LAL_TV_API_URL: ${{ secrets.LAL_TV_API_URL }}
+          PLAY_TOKEN: ${{ secrets.PLAY_TOKEN }}
         run: |
           python scripts/Lal_tv_generator.py
 
@@ -39,6 +40,7 @@ jobs:
 
           git add Lal/kb/IPTVLINKS/lol.m3u
 
-          git diff --cached --quiet || git commit -m "Update LAL TV Playlist"
+          git diff --cached --quiet || \
+            git commit -m "Update LAL TV Playlist"
 
           git push
