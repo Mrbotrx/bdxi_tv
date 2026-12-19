@@ -1,296 +1,321 @@
 import os
 import re
 import requests
-
-from pathlib import Path
-from urllib.parse import urljoin
 from datetime import datetime, timezone
-from collections import defaultdict
-
+from urllib.parse import urljoin, urlencode, quote
 
 # ==========================================
-# LAL TV ADVANCED PLAYLIST
+# LAL TV ADVANCED IPTV PLAYLIST GENERATOR
 # MADE BY: KALLYAN BISWAS
 # ==========================================
 
-BASE_DIR = Path(__file__).resolve().parent.parent
-
-OUTPUT = BASE_DIR / "Lal/kb/IPTVLINKS/lol.m3u"
-
 API_URL = "https://bdixbd.net/watch/list"
 
-BASE_URL = "https://bdixbd.net/"
+OUTPUT_FILE = "Lal/kb/IPTVLINKS/lol.m3u"
 
-# Authorized playback URLs supplied separately.
-STREAM_MAP = os.getenv("AUTHORIZED_STREAM_MAP", "")
+BASE_URL = "https://bdixbd.net"
 
-SOCIAL = {
-    "FACEBOOK": "https://www.facebook.com/kallyan.biswas.29",
-    "TELEGRAM": "https://t.me/iptvlinksm3u8",
-    "GROUP": "https://t.me/+3jQXyzee8EBiMjE1"
-}
+LOGO = (
+    "https://raw.githubusercontent.com/Mrbotrx/"
+    "Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg"
+)
 
-PERMANENT = {
-    "name": "IPTV LINKS",
-    "group": "IPTV LINKS",
-    "logo": "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg",
-    "url": "https://github.com/Mrbotrx/Mrbotrx/raw/refs/heads/main/IPTV_LINKS_VIDEO.mp4"
-}
+VIDEO = (
+    "https://github.com/Mrbotrx/Mrbotrx/raw/refs/heads/main/"
+    "IPTV_LINKS_VIDEO.mp4"
+)
 
-session = requests.Session()
+FACEBOOK = "https://www.facebook.com/kallyan.biswas.29"
 
-session.headers.update({
+TELEGRAM = "https://t.me/iptvlinksm3u8"
+
+TELEGRAM_GROUP = "https://t.me/+3jQXyzee8EBiMjE1"
+
+
+HEADERS = {
     "User-Agent": "Mozilla/5.0",
-    "Accept": "application/json"
-})
-
-
-# ==========================================
-# HELPERS
-# ==========================================
-
-def clean(value):
-
-    return re.sub(
-        r"[\r\n]",
-        " ",
-        str(value or "")
-    ).strip()
-
-
-def logo_url(path):
-
-    if not path:
-        return ""
-
-    return urljoin(BASE_URL, path)
+    "Accept": "application/json",
+}
 
 
 # ==========================================
 # FETCH API
 # ==========================================
 
-def fetch_channels():
+def fetch_api():
 
-    try:
+    print("[INFO] Connecting to API...")
 
-        response = session.get(
-            API_URL,
-            timeout=25
-        )
+    response = requests.get(
+        API_URL,
+        headers=HEADERS,
+        timeout=40
+    )
 
-        response.raise_for_status()
+    response.raise_for_status()
 
-        data = response.json()
+    data = response.json()
 
-        if isinstance(data, list):
-            return data
+    print("[SUCCESS] API Connected")
 
-        if isinstance(data, dict):
-
-            for key in [
-                "channels",
-                "data",
-                "results",
-                "items"
-            ]:
-
-                if isinstance(data.get(key), list):
-                    return data[key]
-
-        return []
-
-    except Exception as error:
-
-        print("API ERROR:", error)
-
-        return []
+    return data
 
 
 # ==========================================
-# AUTHORIZED STREAM MAP
+# FIND CHANNEL LIST
 # ==========================================
 
-def load_streams():
+def find_channels(data):
 
-    if not STREAM_MAP:
-        return {}
+    if isinstance(data, list):
 
-    try:
-
-        import json
-
-        data = json.loads(STREAM_MAP)
-
-        if isinstance(data, dict):
+        if data and all(
+            isinstance(x, dict) and "id" in x
+            for x in data
+        ):
             return data
 
-    except Exception as error:
+        for item in data:
 
-        print("STREAM MAP ERROR:", error)
+            result = find_channels(item)
 
-    return {}
+            if result:
+                return result
+
+    elif isinstance(data, dict):
+
+        channels = data.get("channels")
+
+        if isinstance(channels, list):
+            return channels
+
+        for value in data.values():
+
+            if isinstance(value, (dict, list)):
+
+                result = find_channels(value)
+
+                if result:
+                    return result
+
+    return []
+
+
+# ==========================================
+# FIND TOKEN
+# ==========================================
+
+def find_token(data):
+
+    # GitHub repository variable/secret fallback
+    token = os.getenv("PLAY_TOKEN", "").strip()
+
+    if token:
+        return token
+
+    if isinstance(data, dict):
+
+        token = data.get("token")
+
+        if isinstance(token, str) and token.strip():
+            return token.strip()
+
+        for value in data.values():
+
+            if isinstance(value, (dict, list)):
+
+                result = find_token(value)
+
+                if result:
+                    return result
+
+    elif isinstance(data, list):
+
+        for item in data:
+
+            result = find_token(item)
+
+            if result:
+                return result
+
+    return None
+
+
+# ==========================================
+# CLEAN TEXT
+# ==========================================
+
+def clean_text(value):
+
+    value = str(value or "").strip()
+
+    value = re.sub(r"[\r\n\t]+", " ", value)
+
+    return value
+
+
+# ==========================================
+# BUILD CHANNEL URL
+# ==========================================
+
+def build_stream_url(channel_id, token):
+
+    channel_id = quote(str(channel_id), safe="")
+
+    endpoint = f"{BASE_URL}/play/{channel_id}/web.m3u8"
+
+    params = urlencode({
+        "token": token
+    })
+
+    return f"{endpoint}?{params}"
+
+
+# ==========================================
+# BUILD LOGO URL
+# ==========================================
+
+def build_logo(path):
+
+    if not path:
+        return ""
+
+    if path.startswith("http://") or path.startswith("https://"):
+        return path
+
+    return urljoin(BASE_URL + "/", path.lstrip("/"))
 
 
 # ==========================================
 # PROCESS CHANNELS
 # ==========================================
 
-def process_channels(raw, streams):
+def process_channels(channels, token):
 
-    channels = []
+    result = []
 
     seen = set()
 
-    for item in raw:
+    for channel in channels:
 
-        channel_id = clean(item.get("id"))
+        if not isinstance(channel, dict):
+            continue
 
-        name = clean(item.get("name"))
+        channel_id = clean_text(channel.get("id"))
 
-        group = clean(
-            item.get("group") or "Other"
+        name = clean_text(channel.get("name"))
+
+        group = clean_text(
+            channel.get("group", "Others")
         )
 
-        logo = logo_url(
-            item.get("logo")
-        )
+        logo = build_logo(channel.get("logo"))
 
-        online = item.get("online")
+        online = channel.get("online")
 
         if not channel_id or not name:
             continue
 
-        if online is False:
+        if online is not True:
             continue
 
-        stream = streams.get(channel_id, "")
-
-        if not stream:
+        if channel_id in seen:
             continue
 
-        if not stream.startswith("https://"):
-            continue
+        seen.add(channel_id)
 
-        if stream in seen:
-            continue
-
-        seen.add(stream)
-
-        channels.append({
-            "id": channel_id,
-            "name": name,
-            "group": group,
-            "logo": logo,
-            "url": stream
-        })
-
-    return channels
-
-
-# ==========================================
-# CHECK WORKING STREAM
-# ==========================================
-
-def check_stream(channel):
-
-    try:
-
-        response = requests.get(
-            channel["url"],
-            headers={
-                "User-Agent": "Mozilla/5.0"
-            },
-            timeout=12,
-            stream=True
+        stream_url = build_stream_url(
+            channel_id,
+            token
         )
 
-        status = response.status_code
+        result.append({
+            "id": channel_id,
+            "name": name,
+            "group": group or "Others",
+            "logo": logo,
+            "url": stream_url
+        })
 
-        response.close()
-
-        return channel if status == 200 else None
-
-    except requests.RequestException:
-
-        return None
+    return result
 
 
 # ==========================================
-# HEADER
+# GENERATE M3U
 # ==========================================
 
-def make_header(total):
+def generate_playlist(channels):
 
-    updated = datetime.now(
-        timezone.utc
-    ).strftime("%Y-%m-%d %H:%M UTC")
+    now = datetime.now(timezone.utc)
 
-    return "\n".join([
-
+    lines = [
         "#EXTM3U",
         "#EXTENC:UTF-8",
         "# ==================================",
         "# LAL TV ADVANCED IPTV PLAYLIST",
         "# MADE BY: KALLYAN BISWAS",
         "# ==================================",
-        f"#TOTAL CHANNELS: {total}",
-        f"#LAST UPDATE: {updated}",
-        f"#FACEBOOK: {SOCIAL['FACEBOOK']}",
-        f"#TELEGRAM: {SOCIAL['TELEGRAM']}",
-        f"#TELEGRAM GROUP: {SOCIAL['GROUP']}",
+        f"#TOTAL CHANNELS: {len(channels) + 1}",
+        f"#LAST UPDATE: {now.strftime('%Y-%m-%d %H:%M UTC')}",
+        f"#FACEBOOK: {FACEBOOK}",
+        f"#TELEGRAM: {TELEGRAM}",
+        f"#TELEGRAM GROUP: {TELEGRAM_GROUP}",
         "#STATUS: AUTO UPDATED",
+        "",
+    ]
+
+    # Permanent IPTV LINKS channel
+
+    lines.extend([
+        f'#EXTINF:-1 tvg-id="" tvg-name="IPTV LINKS" '
+        f'tvg-logo="{LOGO}" group-title="IPTV LINKS",IPTV LINKS',
+        VIDEO,
         ""
     ])
 
+    # API Channels
 
-# ==========================================
-# WRITE PLAYLIST
-# ==========================================
+    for channel in channels:
 
-def write_playlist(channels):
-
-    OUTPUT.parent.mkdir(
-        parents=True,
-        exist_ok=True
-    )
-
-    all_channels = [PERMANENT] + channels
-
-    lines = [
-        make_header(len(all_channels))
-    ]
-
-    for channel in all_channels:
-
-        name = clean(channel["name"])
-
-        group = clean(channel["group"])
-
+        name = channel["name"]
+        group = channel["group"]
         logo = channel["logo"]
-
-        stream = channel["url"]
+        url = channel["url"]
 
         lines.append(
-            f'#EXTINF:-1 '
-            f'tvg-id="" '
+            f'#EXTINF:-1 tvg-id="{channel["id"]}" '
             f'tvg-name="{name}" '
             f'tvg-logo="{logo}" '
-            f'group-title="{group}",'
-            f'{name}'
+            f'group-title="{group}",{name}'
         )
 
-        lines.append(stream)
+        lines.append(url)
 
         lines.append("")
 
-    OUTPUT.write_text(
-        "\n".join(lines),
-        encoding="utf-8"
+    return "\n".join(lines)
+
+
+# ==========================================
+# SAVE PLAYLIST
+# ==========================================
+
+def save_playlist(content):
+
+    os.makedirs(
+        os.path.dirname(OUTPUT_FILE),
+        exist_ok=True
     )
 
-    print("TOTAL:", len(all_channels))
-    print("OUTPUT:", OUTPUT)
+    with open(
+        OUTPUT_FILE,
+        "w",
+        encoding="utf-8"
+    ) as file:
+
+        file.write(content)
+
+    print("[SUCCESS] Playlist Saved:", OUTPUT_FILE)
 
 
 # ==========================================
@@ -299,51 +324,63 @@ def write_playlist(channels):
 
 def main():
 
-    print("LAL TV GENERATOR STARTED")
+    try:
 
-    raw = fetch_channels()
+        data = fetch_api()
 
-    if not raw:
+        channels = find_channels(data)
 
-        print("API EMPTY")
+        print("[INFO] API Channels Found:", len(channels))
 
-        return
+        if not channels:
 
-    print("API CHANNELS:", len(raw))
+            raise RuntimeError(
+                "No channels found in API response. "
+                "Check API JSON structure."
+            )
 
-    streams = load_streams()
+        token = find_token(data)
 
-    channels = process_channels(
-        raw,
-        streams
-    )
+        if not token:
 
-    print("AUTHORIZED CHANNELS:", len(channels))
+            raise RuntimeError(
+                "Playback token missing. "
+                "Set PLAY_TOKEN after obtaining a valid token."
+            )
 
-    from concurrent.futures import ThreadPoolExecutor
+        print("[SUCCESS] Playback token found")
 
-    working = []
-
-    with ThreadPoolExecutor(max_workers=10) as executor:
-
-        for result in executor.map(check_stream, channels):
-
-            if result:
-
-                working.append(result)
-
-                print("[ONLINE]", result["name"])
-
-    working.sort(
-        key=lambda x: (
-            x["group"].lower(),
-            x["name"].lower()
+        processed = process_channels(
+            channels,
+            token
         )
-    )
 
-    write_playlist(working)
+        print(
+            "[INFO] Online Channels:",
+            len(processed)
+        )
+
+        if not processed:
+
+            raise RuntimeError(
+                "No online channels found."
+            )
+
+        playlist = generate_playlist(processed)
+
+        save_playlist(playlist)
+
+        print("==================================")
+        print("LAL TV PLAYLIST GENERATION SUCCESS")
+        print("TOTAL CHANNELS:", len(processed) + 1)
+        print("==================================")
+
+    except Exception as error:
+
+        print("[ERROR]", str(error))
+
+        raise
 
 
 if __name__ == "__main__":
-
     main()
