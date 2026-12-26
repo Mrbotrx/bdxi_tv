@@ -4,8 +4,8 @@
 # LAL TV ADVANCED IPTV PLAYLIST
 # MADE BY: KALLYAN BISWAS
 # ==================================
-#TOTAL CHANNELS: 320
-#LAST UPDATE: 2026-12-25 23:59 UTC
+#TOTAL CHANNELS: 336
+#LAST UPDATE: 2026-12-26 05:50 UTC
 #FACEBOOK: https://www.facebook.com/kallyan.biswas.29
 #TELEGRAM: https://t.me/iptvlinksm3u8
 #TELEGRAM GROUP: https://t.me/+3jQXyzee8EBiMjE1
@@ -18,959 +18,1007 @@
 #EXTINF:-1 tvg-id="" tvg-name="IPTV LINKS" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="IPTV LINKS",IPTV LINKS
 https://github.com/Mrbotrx/Mrbotrx/raw/refs/heads/main/IPTV_LINKS_VIDEO.mp4
 
-#EXTINF:-1 tvg-id="b4c4" tvg-name="Big Magic (576p)" tvg-logo="" group-title="Indian",Big Magic (576p)
-https://bdixbd.net/play/b4c4/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bd18" tvg-name="POP TV" tvg-logo="https://bdixbd.net/logos/POP%20TV.png?v=1796834384477" group-title="Others",POP TV
-https://bdixbd.net/play/bd18/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="biq2" tvg-name="Live2" tvg-logo="" group-title="Others",Live2
-https://bdixbd.net/play/biq2/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b04c" tvg-name="Planet Fun" tvg-logo="https://bdixbd.net/logos/Planet%20Fun.png?v=1796834384013" group-title="Others",Planet Fun
-https://bdixbd.net/play/b04c/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b7ao" tvg-name="Kidzone Pakistan" tvg-logo="" group-title="Others",Kidzone Pakistan
-https://bdixbd.net/play/b7ao/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bqoc" tvg-name="Capital TV" tvg-logo="https://bdixbd.net/logos/Capital%20TV.png?v=1796834388526" group-title="Others",Capital TV
-https://bdixbd.net/play/bqoc/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bg69" tvg-name="Live4" tvg-logo="" group-title="Others",Live4
-https://bdixbd.net/play/bg69/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b8x0" tvg-name="Live" tvg-logo="https://bdixbd.net/logos/Live.png?v=1796834319459" group-title="Others",Live
-https://bdixbd.net/play/b8x0/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b6pc" tvg-name="Channel S" tvg-logo="https://bdixbd.net/logos/Channel%20S.png?v=1796834317880" group-title="Bangla",Channel S
-https://bdixbd.net/play/b6pc/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bzjq" tvg-name="Disney International" tvg-logo="https://bdixbd.net/logos/Disney%20International.png?v=1796144509708" group-title="Kids",Disney International
-https://bdixbd.net/play/bzjq/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bc8t" tvg-name="Live6" tvg-logo="" group-title="Others",Live6
-https://bdixbd.net/play/bc8t/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bgvl" tvg-name="Live14" tvg-logo="" group-title="Others",Live14
-https://bdixbd.net/play/bgvl/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b5vm" tvg-name="Live12" tvg-logo="" group-title="Others",Live12
-https://bdixbd.net/play/b5vm/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b2bv" tvg-name="Live8" tvg-logo="" group-title="Others",Live8
-https://bdixbd.net/play/b2bv/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b1ap" tvg-name="Live10" tvg-logo="" group-title="Others",Live10
-https://bdixbd.net/play/b1ap/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bj26" tvg-name="BTV Chattagram" tvg-logo="" group-title="Bangla",BTV Chattagram
-https://bdixbd.net/play/bj26/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="byau" tvg-name="Nickelodeon Latin America (1080p)" tvg-logo="" group-title="Kids",Nickelodeon Latin America (1080p)
-https://bdixbd.net/play/byau/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bnun" tvg-name="Disney Jr. Latin America South (1080p)" tvg-logo="" group-title="Kids",Disney Jr. Latin America South (1080p)
-https://bdixbd.net/play/bnun/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bndv" tvg-name="ETV Music (1080p)" tvg-logo="" group-title="Music",ETV Music (1080p)
-https://bdixbd.net/play/bndv/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bfam" tvg-name="Zee News (1080p)" tvg-logo="" group-title="News",Zee News (1080p)
-https://bdixbd.net/play/bfam/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bmk9" tvg-name="Nicktoons (Czech Republic)" tvg-logo="" group-title="News",Nicktoons (Czech Republic)
-https://bdixbd.net/play/bmk9/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bijy" tvg-name="Disney XD (Poland) (576p)" tvg-logo="" group-title="Kids",Disney XD (Poland) (576p)
-https://bdixbd.net/play/bijy/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bbgn" tvg-name="Aastha Telugu (720p)" tvg-logo="" group-title="Religious",Aastha Telugu (720p)
-https://bdixbd.net/play/bbgn/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b9am" tvg-name="ETV Plus HD (1080p)" tvg-logo="" group-title="Others",ETV Plus HD (1080p)
-https://bdixbd.net/play/b9am/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b12g" tvg-name="Qello Concerts by Stingray (1080p)" tvg-logo="" group-title="Others",Qello Concerts by Stingray (1080p)
-https://bdixbd.net/play/b12g/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bkxt" tvg-name="Goldmines Movies (576p)" tvg-logo="" group-title="Movies",Goldmines Movies (576p)
-https://bdixbd.net/play/bkxt/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b4g6" tvg-name="Chikitoonz (1080p)" tvg-logo="" group-title="Others",Chikitoonz (1080p)
-https://bdixbd.net/play/b4g6/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b2i3" tvg-name="Total Bhakti (1080p)" tvg-logo="" group-title="Religious",Total Bhakti (1080p)
-https://bdixbd.net/play/b2i3/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b37t" tvg-name="CBBC HD [Not 24/7]" tvg-logo="" group-title="Others",CBBC HD [Not 24/7]
-https://bdixbd.net/play/b37t/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bisw" tvg-name="ETV Beats (1080p)" tvg-logo="" group-title="Others",ETV Beats (1080p)
-https://bdixbd.net/play/bisw/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b74g" tvg-name="Zodiak TV (1080p)" tvg-logo="" group-title="Others",Zodiak TV (1080p)
-https://bdixbd.net/play/b74g/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bn0p" tvg-name="Cartoonito CEE Bulgary" tvg-logo="" group-title="Kids",Cartoonito CEE Bulgary
-https://bdixbd.net/play/bn0p/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="be3z" tvg-name="Aastha Kannada (720p)" tvg-logo="" group-title="Religious",Aastha Kannada (720p)
-https://bdixbd.net/play/be3z/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b2gq" tvg-name="Epic Bharat Digital (1080p)" tvg-logo="" group-title="Others",Epic Bharat Digital (1080p)
-https://bdixbd.net/play/b2gq/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b2fz" tvg-name="Cartoon Network Arabic" tvg-logo="" group-title="Kids",Cartoon Network Arabic
-https://bdixbd.net/play/b2fz/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bolx" tvg-name="Punjabi Shorts (1080p)" tvg-logo="" group-title="Others",Punjabi Shorts (1080p)
-https://bdixbd.net/play/bolx/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bawa" tvg-name="Disney Channel Latin America Mexico (720p)" tvg-logo="" group-title="Kids",Disney Channel Latin America Mexico (720p)
-https://bdixbd.net/play/bawa/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bi0j" tvg-name="Disney Channel (Hungary)" tvg-logo="" group-title="Kids",Disney Channel (Hungary)
-https://bdixbd.net/play/bi0j/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="baq8" tvg-name="ETV Telugu HD (1080p)" tvg-logo="" group-title="Others",ETV Telugu HD (1080p)
-https://bdixbd.net/play/baq8/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bcex" tvg-name="Kabaddi 24x7 (720p)" tvg-logo="" group-title="Others",Kabaddi 24x7 (720p)
-https://bdixbd.net/play/bcex/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bk6r" tvg-name="Nick Jr. (Hungary)" tvg-logo="" group-title="Kids",Nick Jr. (Hungary)
-https://bdixbd.net/play/bk6r/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bkr3" tvg-name="Stingray Naturescape (1080p)" tvg-logo="" group-title="Documentary",Stingray Naturescape (1080p)
-https://bdixbd.net/play/bkr3/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="br4h" tvg-name="Kolyokklub" tvg-logo="" group-title="Others",Kolyokklub
-https://bdixbd.net/play/br4h/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="beug" tvg-name="ABP Ananda (1080p)" tvg-logo="" group-title="News",ABP Ananda (1080p)
-https://bdixbd.net/play/beug/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bq9d" tvg-name="Nicktoons (Romania) (576p)" tvg-logo="" group-title="Kids",Nicktoons (Romania) (576p)
-https://bdixbd.net/play/bq9d/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bp2o" tvg-name="Sony Entertainment Television HD (1080p)" tvg-logo="" group-title="Indian",Sony Entertainment Television HD (1080p)
-https://bdixbd.net/play/bp2o/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bpej" tvg-name="GTC Punjabi (1080p)" tvg-logo="" group-title="Others",GTC Punjabi (1080p)
-https://bdixbd.net/play/bpej/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bfm9" tvg-name="Asianet HD (1080p)" tvg-logo="" group-title="Indian",Asianet HD (1080p)
-https://bdixbd.net/play/bfm9/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bjhl" tvg-name="JimJam" tvg-logo="" group-title="Kids",JimJam
-https://bdixbd.net/play/bjhl/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bvwt" tvg-name="PLUSPLUS" tvg-logo="" group-title="Others",PLUSPLUS
-https://bdixbd.net/play/bvwt/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bbgj" tvg-name="Cartoonito CEE Czechia" tvg-logo="" group-title="Kids",Cartoonito CEE Czechia
-https://bdixbd.net/play/bbgj/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b7bf" tvg-name="B4U Music (576p)" tvg-logo="" group-title="Music",B4U Music (576p)
-https://bdixbd.net/play/b7bf/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bk75" tvg-name="Nicktoons (United States) (720p)" tvg-logo="" group-title="Kids",Nicktoons (United States) (720p)
-https://bdixbd.net/play/bk75/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="big2" tvg-name="The Jungle Book (1080p)" tvg-logo="" group-title="Others",The Jungle Book (1080p)
-https://bdixbd.net/play/big2/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b8g3" tvg-name="Stingray Today's K-Pop (1080p)" tvg-logo="" group-title="Others",Stingray Today's K-Pop (1080p)
-https://bdixbd.net/play/b8g3/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bovz" tvg-name="South Station (1080p)" tvg-logo="" group-title="Others",South Station (1080p)
-https://bdixbd.net/play/bovz/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bjo7" tvg-name="RT India (1080p)" tvg-logo="" group-title="News",RT India (1080p)
-https://bdixbd.net/play/bjo7/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bonx" tvg-name="Malappuram Cable Vision (1080p)" tvg-logo="" group-title="Others",Malappuram Cable Vision (1080p)
-https://bdixbd.net/play/bonx/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="boes" tvg-name="Cartoon Network Latin America South Atlantic (1080p)" tvg-logo="" group-title="Kids",Cartoon Network Latin America South Atlantic (1080p)
-https://bdixbd.net/play/boes/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="brdd" tvg-name="Disney Channel (Czech Republic)" tvg-logo="" group-title="News",Disney Channel (Czech Republic)
-https://bdixbd.net/play/brdd/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="be1i" tvg-name="Tooncast Brazil (720p)" tvg-logo="" group-title="Kids",Tooncast Brazil (720p)
-https://bdixbd.net/play/be1i/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bp1u" tvg-name="News18 Uttar Pradesh Uttarakhand (1080p)" tvg-logo="" group-title="News",News18 Uttar Pradesh Uttarakhand (1080p)
-https://bdixbd.net/play/bp1u/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bkb6" tvg-name="Zee Uttar Pradesh/Uttarakhand (720p)" tvg-logo="" group-title="Others",Zee Uttar Pradesh/Uttarakhand (720p)
-https://bdixbd.net/play/bkb6/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b4vi" tvg-name="Apna Punjab TV (India) (576p)" tvg-logo="" group-title="Others",Apna Punjab TV (India) (576p)
-https://bdixbd.net/play/b4vi/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bqcj" tvg-name="Mastiii (576p)" tvg-logo="" group-title="Music",Mastiii (576p)
-https://bdixbd.net/play/bqcj/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bbkg" tvg-name="Disney Junior (Czech Republic)" tvg-logo="" group-title="News",Disney Junior (Czech Republic)
-https://bdixbd.net/play/bbkg/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bsuk" tvg-name="Boomerang (United States) (720p)" tvg-logo="" group-title="Kids",Boomerang (United States) (720p)
-https://bdixbd.net/play/bsuk/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bbem" tvg-name="Boomerang (United Kingdom) (1080p)" tvg-logo="" group-title="Kids",Boomerang (United Kingdom) (1080p)
-https://bdixbd.net/play/bbem/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b1bb" tvg-name="Mazhavil Manorama (576p)" tvg-logo="" group-title="Others",Mazhavil Manorama (576p)
-https://bdixbd.net/play/b1bb/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bmvg" tvg-name="Zee 24 Kalak (720p)" tvg-logo="" group-title="Others",Zee 24 Kalak (720p)
-https://bdixbd.net/play/bmvg/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bvrh" tvg-name="The Movie Club (1080p)" tvg-logo="" group-title="Movies",The Movie Club (1080p)
-https://bdixbd.net/play/bvrh/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b2vb" tvg-name="Nickelodeon Arabia (1080i)" tvg-logo="" group-title="Kids",Nickelodeon Arabia (1080i)
-https://bdixbd.net/play/b2vb/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b2yz" tvg-name="DD Sports (1080p)" tvg-logo="" group-title="Sports",DD Sports (1080p)
-https://bdixbd.net/play/b2yz/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bm5m" tvg-name="Cartoon Network Latin America South Pacific (576p)" tvg-logo="" group-title="Kids",Cartoon Network Latin America South Pacific (576p)
-https://bdixbd.net/play/bm5m/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b8oz" tvg-name="Minimax (Hungary)" tvg-logo="" group-title="Others",Minimax (Hungary)
-https://bdixbd.net/play/b8oz/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b2yt" tvg-name="NK TV Bangla (576p)" tvg-logo="" group-title="Bangla",NK TV Bangla (576p)
-https://bdixbd.net/play/b2yt/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b1gr" tvg-name="Nick Jr. Arabia (1080p)" tvg-logo="" group-title="Kids",Nick Jr. Arabia (1080p)
-https://bdixbd.net/play/b1gr/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bdf1" tvg-name="Hare Krsna Music (1080p)" tvg-logo="" group-title="Music",Hare Krsna Music (1080p)
-https://bdixbd.net/play/bdf1/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bz6q" tvg-name="Sky Kids (720p)" tvg-logo="" group-title="Kids",Sky Kids (720p)
-https://bdixbd.net/play/bz6q/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b6ed" tvg-name="Plim Plim (1080p)" tvg-logo="" group-title="Others",Plim Plim (1080p)
-https://bdixbd.net/play/b6ed/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bi3n" tvg-name="Minimax (Pakistan) (360p)" tvg-logo="" group-title="Others",Minimax (Pakistan) (360p)
-https://bdixbd.net/play/bi3n/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bjh1" tvg-name="Cartoon Network CEE Ukraine (576p)" tvg-logo="" group-title="Kids",Cartoon Network CEE Ukraine (576p)
-https://bdixbd.net/play/bjh1/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bzlq" tvg-name="Global India (720p)" tvg-logo="" group-title="Others",Global India (720p)
-https://bdixbd.net/play/bzlq/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="brdn" tvg-name="Malabar Channel Live (720p)" tvg-logo="" group-title="Others",Malabar Channel Live (720p)
-https://bdixbd.net/play/brdn/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="br9e" tvg-name="Boomerang (France) HD (720p)" tvg-logo="" group-title="Kids",Boomerang (France) HD (720p)
-https://bdixbd.net/play/br9e/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bw0p" tvg-name="Zee Madhya Pradesh Chhattisgarh (720p)" tvg-logo="" group-title="Others",Zee Madhya Pradesh Chhattisgarh (720p)
-https://bdixbd.net/play/bw0p/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bw2a" tvg-name="Sanskar TV (1080p)" tvg-logo="" group-title="Religious",Sanskar TV (1080p)
-https://bdixbd.net/play/bw2a/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="ba7n" tvg-name="ETV Josh (1080p)" tvg-logo="" group-title="Others",ETV Josh (1080p)
-https://bdixbd.net/play/ba7n/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bmvr" tvg-name="MK Six (576p)" tvg-logo="" group-title="Others",MK Six (576p)
-https://bdixbd.net/play/bmvr/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bn6s" tvg-name="Raj Musix Kannada (576p)" tvg-logo="" group-title="Others",Raj Musix Kannada (576p)
-https://bdixbd.net/play/bn6s/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b8pj" tvg-name="Nicktoons (Hungary)" tvg-logo="" group-title="Kids",Nicktoons (Hungary)
-https://bdixbd.net/play/b8pj/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bcxt" tvg-name="BRTV Kaku Childrens Channel (1080p)" tvg-logo="" group-title="Others",BRTV Kaku Childrens Channel (1080p)
-https://bdixbd.net/play/bcxt/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bt9h" tvg-name="Starz Kids & Family (1080p)" tvg-logo="" group-title="Kids",Starz Kids & Family (1080p)
-https://bdixbd.net/play/bt9h/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bpyp" tvg-name="Cartoon Network (Turkiye)" tvg-logo="" group-title="Kids",Cartoon Network (Turkiye)
-https://bdixbd.net/play/bpyp/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bev4" tvg-name="Disney Channel Latin America (1080p)" tvg-logo="" group-title="Kids",Disney Channel Latin America (1080p)
-https://bdixbd.net/play/bev4/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="brrd" tvg-name="Zee 24 Ghanta" tvg-logo="" group-title="Others",Zee 24 Ghanta
-https://bdixbd.net/play/brrd/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b6ye" tvg-name="Punjabi Music HD (720p)" tvg-logo="" group-title="Music",Punjabi Music HD (720p)
-https://bdixbd.net/play/b6ye/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b193" tvg-name="News18 Tamil Nadu (1080p)" tvg-logo="" group-title="News",News18 Tamil Nadu (1080p)
-https://bdixbd.net/play/b193/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bwux" tvg-name="Colors Kannada HD (1080i)" tvg-logo="" group-title="Indian",Colors Kannada HD (1080i)
-https://bdixbd.net/play/bwux/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bfrc" tvg-name="Carousel +4 (720p)" tvg-logo="" group-title="Others",Carousel +4 (720p)
-https://bdixbd.net/play/bfrc/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bq98" tvg-name="Memorias TV Toons (1080p)" tvg-logo="" group-title="Kids",Memorias TV Toons (1080p)
-https://bdixbd.net/play/bq98/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="blts" tvg-name="TV2 Kids" tvg-logo="" group-title="Kids",TV2 Kids
-https://bdixbd.net/play/blts/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bi80" tvg-name="Discovery Kids Latin America (1080p)" tvg-logo="" group-title="Kids",Discovery Kids Latin America (1080p)
-https://bdixbd.net/play/bi80/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bkz5" tvg-name="Zee Telugu News (720p)" tvg-logo="" group-title="News",Zee Telugu News (720p)
-https://bdixbd.net/play/bkz5/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bzag" tvg-name="Suriyan TV (576p)" tvg-logo="" group-title="Others",Suriyan TV (576p)
-https://bdixbd.net/play/bzag/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b6kx" tvg-name="News18 Assam North-East (1080p)" tvg-logo="" group-title="News",News18 Assam North-East (1080p)
-https://bdixbd.net/play/b6kx/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bg1a" tvg-name="News18 Gujarati (1080p)" tvg-logo="" group-title="News",News18 Gujarati (1080p)
-https://bdixbd.net/play/bg1a/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b3ee" tvg-name="Anand TV (India) (1080p)" tvg-logo="" group-title="Others",Anand TV (India) (1080p)
-https://bdixbd.net/play/b3ee/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bw7r" tvg-name="Vision (India) (576p)" tvg-logo="" group-title="Others",Vision (India) (576p)
-https://bdixbd.net/play/bw7r/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bxiv" tvg-name="ETV Life (1080p)" tvg-logo="" group-title="Others",ETV Life (1080p)
-https://bdixbd.net/play/bxiv/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bxg9" tvg-name="Cula4 (576p) [Not 24/7]" tvg-logo="" group-title="Others",Cula4 (576p) [Not 24/7]
-https://bdixbd.net/play/bxg9/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bj5p" tvg-name="Punjabi TV (720p)" tvg-logo="" group-title="Others",Punjabi TV (720p)
-https://bdixbd.net/play/bj5p/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="befe" tvg-name="Goldmines (576p)" tvg-logo="" group-title="Others",Goldmines (576p)
-https://bdixbd.net/play/befe/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bn63" tvg-name="Citi Channel Online (720p)" tvg-logo="" group-title="Others",Citi Channel Online (720p)
-https://bdixbd.net/play/bn63/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bwav" tvg-name="Nickelodeon (Bulgaria)" tvg-logo="" group-title="Kids",Nickelodeon (Bulgaria)
-https://bdixbd.net/play/bwav/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bt9s" tvg-name="Times Now Navbharat (1080p)" tvg-logo="" group-title="News",Times Now Navbharat (1080p)
-https://bdixbd.net/play/bt9s/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b6x7" tvg-name="Anmol Cinema (576p)" tvg-logo="" group-title="Movies",Anmol Cinema (576p)
-https://bdixbd.net/play/b6x7/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bqy4" tvg-name="CNN News 18 (1080p)" tvg-logo="" group-title="News",CNN News 18 (1080p)
-https://bdixbd.net/play/bqy4/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bx83" tvg-name="News18 Madhya Pradesh/Chhattisgarh (1080p)" tvg-logo="" group-title="News",News18 Madhya Pradesh/Chhattisgarh (1080p)
-https://bdixbd.net/play/bx83/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="blx8" tvg-name="Nick Jr. (Italy) (720p)" tvg-logo="" group-title="Kids",Nick Jr. (Italy) (720p)
-https://bdixbd.net/play/blx8/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bfzb" tvg-name="Colors Marathi HD (720p)" tvg-logo="" group-title="Indian",Colors Marathi HD (720p)
-https://bdixbd.net/play/bfzb/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bnh9" tvg-name="Movie Punjab (720p)" tvg-logo="" group-title="Movies",Movie Punjab (720p)
-https://bdixbd.net/play/bnh9/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="by66" tvg-name="Pulari TV (576p)" tvg-logo="" group-title="Others",Pulari TV (576p)
-https://bdixbd.net/play/by66/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bnmf" tvg-name="Mahua Play (1080p)" tvg-logo="" group-title="Others",Mahua Play (1080p)
-https://bdixbd.net/play/bnmf/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bc35" tvg-name="Cartoonito (United Kingdom) (576p)" tvg-logo="" group-title="Kids",Cartoonito (United Kingdom) (576p)
-https://bdixbd.net/play/bc35/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bfkz" tvg-name="News18 Marathi (1080p)" tvg-logo="" group-title="News",News18 Marathi (1080p)
-https://bdixbd.net/play/bfkz/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bfjv" tvg-name="Aastha Bhajan (720p)" tvg-logo="" group-title="Religious",Aastha Bhajan (720p)
-https://bdixbd.net/play/bfjv/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bnn4" tvg-name="Cartoon Network CEE Bulgary" tvg-logo="" group-title="Kids",Cartoon Network CEE Bulgary
-https://bdixbd.net/play/bnn4/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b235" tvg-name="One Paschima (400p)" tvg-logo="" group-title="Others",One Paschima (400p)
-https://bdixbd.net/play/b235/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bn4p" tvg-name="123TV (480p)" tvg-logo="" group-title="Others",123TV (480p)
-https://bdixbd.net/play/bn4p/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="byrk" tvg-name="Metro TV (India) (1080p)" tvg-logo="" group-title="Others",Metro TV (India) (1080p)
-https://bdixbd.net/play/byrk/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="buud" tvg-name="PTC Music (720p)" tvg-logo="" group-title="Music",PTC Music (720p)
-https://bdixbd.net/play/buud/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b4d2" tvg-name="Nick Jr. (Romania) (576i)" tvg-logo="" group-title="Kids",Nick Jr. (Romania) (576i)
-https://bdixbd.net/play/b4d2/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bjqo" tvg-name="Disney Channel (Bulgaria) (576i)" tvg-logo="" group-title="Kids",Disney Channel (Bulgaria) (576i)
-https://bdixbd.net/play/bjqo/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bmbo" tvg-name="Anmol Cinema 2 (576p)" tvg-logo="" group-title="Movies",Anmol Cinema 2 (576p)
-https://bdixbd.net/play/bmbo/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bxvt" tvg-name="India Daily Live (1080p)" tvg-logo="" group-title="Others",India Daily Live (1080p)
-https://bdixbd.net/play/bxvt/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b6ct" tvg-name="ETV Cinema HD (1080p)" tvg-logo="" group-title="Movies",ETV Cinema HD (1080p)
-https://bdixbd.net/play/b6ct/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bc06" tvg-name="Colors Tamil HD (720p)" tvg-logo="" group-title="Indian",Colors Tamil HD (720p)
-https://bdixbd.net/play/bc06/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bpcf" tvg-name="RING" tvg-logo="" group-title="Others",RING
-https://bdixbd.net/play/bpcf/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bby5" tvg-name="Aastha Tamil (480p)" tvg-logo="" group-title="Religious",Aastha Tamil (480p)
-https://bdixbd.net/play/bby5/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bnyd" tvg-name="News18 Rajasthan (1080p)" tvg-logo="" group-title="News",News18 Rajasthan (1080p)
-https://bdixbd.net/play/bnyd/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bkjw" tvg-name="Punjabi Hits (1080p)" tvg-logo="" group-title="Music",Punjabi Hits (1080p)
-https://bdixbd.net/play/bkjw/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bz03" tvg-name="Disney Jr. Latin America North HD (1080p)" tvg-logo="" group-title="Kids",Disney Jr. Latin America North HD (1080p)
-https://bdixbd.net/play/bz03/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bbzw" tvg-name="JimJam Czechia" tvg-logo="" group-title="Kids",JimJam Czechia
-https://bdixbd.net/play/bbzw/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bukm" tvg-name="7X Music (1080p)" tvg-logo="" group-title="Music",7X Music (1080p)
-https://bdixbd.net/play/bukm/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bpot" tvg-name="CCTV-14 HD (1080p)" tvg-logo="" group-title="Others",CCTV-14 HD (1080p)
-https://bdixbd.net/play/bpot/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bqb8" tvg-name="Disney Jr. Latin America (1080p)" tvg-logo="" group-title="Kids",Disney Jr. Latin America (1080p)
-https://bdixbd.net/play/bqb8/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bk9x" tvg-name="Gulli (1080p)" tvg-logo="" group-title="Others",Gulli (1080p)
-https://bdixbd.net/play/bk9x/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b3vq" tvg-name="Malabar Plus (720p)" tvg-logo="" group-title="Others",Malabar Plus (720p)
-https://bdixbd.net/play/b3vq/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bjbp" tvg-name="Aastha HD (720p)" tvg-logo="" group-title="Religious",Aastha HD (720p)
-https://bdixbd.net/play/bjbp/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b26i" tvg-name="Zee Bharat (720p)" tvg-logo="" group-title="Others",Zee Bharat (720p)
-https://bdixbd.net/play/b26i/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bwwl" tvg-name="ABP News (1080p)" tvg-logo="" group-title="News",ABP News (1080p)
-https://bdixbd.net/play/bwwl/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bx4k" tvg-name="Food Food (1080p)" tvg-logo="" group-title="Documentary",Food Food (1080p)
-https://bdixbd.net/play/bx4k/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b8fg" tvg-name="Zee Punjab Haryana Himachal (720p)" tvg-logo="" group-title="Others",Zee Punjab Haryana Himachal (720p)
-https://bdixbd.net/play/b8fg/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="blfr" tvg-name="PTC Punjabi Gold (1080p)" tvg-logo="" group-title="Others",PTC Punjabi Gold (1080p)
-https://bdixbd.net/play/blfr/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b2sw" tvg-name="Sonar Bangla (360p)" tvg-logo="" group-title="Bangla",Sonar Bangla (360p)
-https://bdixbd.net/play/b2sw/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bvs3" tvg-name="Zee 24 Taas (720p)" tvg-logo="" group-title="Others",Zee 24 Taas (720p)
-https://bdixbd.net/play/bvs3/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b3sk" tvg-name="Stingray Easy Listening (1080p)" tvg-logo="" group-title="Others",Stingray Easy Listening (1080p)
-https://bdixbd.net/play/b3sk/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bzmy" tvg-name="Duck TV" tvg-logo="" group-title="Kids",Duck TV
-https://bdixbd.net/play/bzmy/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b5d3" tvg-name="Pitaara (1080p)" tvg-logo="" group-title="Others",Pitaara (1080p)
-https://bdixbd.net/play/b5d3/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bdcm" tvg-name="News18 India (1080p)" tvg-logo="" group-title="News",News18 India (1080p)
-https://bdixbd.net/play/bdcm/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b6eu" tvg-name="Punjab Plus (1080p)" tvg-logo="" group-title="Others",Punjab Plus (1080p)
-https://bdixbd.net/play/b6eu/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bj9w" tvg-name="Cartoon Network CEE Czech Republic" tvg-logo="" group-title="News",Cartoon Network CEE Czech Republic
-https://bdixbd.net/play/bj9w/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bw84" tvg-name="News18 Delhi NCR JK (1080p)" tvg-logo="" group-title="News",News18 Delhi NCR JK (1080p)
-https://bdixbd.net/play/bw84/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bwt0" tvg-name="Ayush Next Communication Network (576p)" tvg-logo="" group-title="Others",Ayush Next Communication Network (576p)
-https://bdixbd.net/play/bwt0/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="btjj" tvg-name="Disney Channel (Poland) HD (1080p)" tvg-logo="" group-title="Kids",Disney Channel (Poland) HD (1080p)
-https://bdixbd.net/play/btjj/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bdyw" tvg-name="Cartoon Network (Pakistan)" tvg-logo="" group-title="Kids",Cartoon Network (Pakistan)
-https://bdixbd.net/play/bdyw/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b9jq" tvg-name="Nickelodeon (Romania) (576i)" tvg-logo="" group-title="Kids",Nickelodeon (Romania) (576i)
-https://bdixbd.net/play/b9jq/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="byvk" tvg-name="Mahaa Max (1080p)" tvg-logo="" group-title="Movies",Mahaa Max (1080p)
-https://bdixbd.net/play/byvk/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bwl8" tvg-name="Discovery Kids Latin America Colombia (1080p)" tvg-logo="" group-title="Kids",Discovery Kids Latin America Colombia (1080p)
-https://bdixbd.net/play/bwl8/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b29t" tvg-name="Star Maa HD (720p)" tvg-logo="" group-title="Others",Star Maa HD (720p)
-https://bdixbd.net/play/b29t/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bn5n" tvg-name="Cartoon Classics" tvg-logo="" group-title="Kids",Cartoon Classics
-https://bdixbd.net/play/bn5n/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bm79" tvg-name="News18 Urdu (1080p)" tvg-logo="" group-title="News",News18 Urdu (1080p)
-https://bdixbd.net/play/bm79/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bcfa" tvg-name="Nickelodeon (United Kingdom) (1080p)" tvg-logo="" group-title="Kids",Nickelodeon (United Kingdom) (1080p)
-https://bdixbd.net/play/bcfa/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bscf" tvg-name="NTV Telugu (1080p)" tvg-logo="" group-title="Bangla",NTV Telugu (1080p)
-https://bdixbd.net/play/bscf/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bft9" tvg-name="Kairali We (576p)" tvg-logo="" group-title="Others",Kairali We (576p)
-https://bdixbd.net/play/bft9/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bllu" tvg-name="Star Jalsha HD (720p)" tvg-logo="" group-title="Bangla",Star Jalsha HD (720p)
-https://bdixbd.net/play/bllu/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b9vv" tvg-name="Pratham Khabar 24x7 (576p)" tvg-logo="" group-title="Others",Pratham Khabar 24x7 (576p)
-https://bdixbd.net/play/b9vv/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bywg" tvg-name="BSTV (India) (720p)" tvg-logo="" group-title="Others",BSTV (India) (720p)
-https://bdixbd.net/play/bywg/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bv7n" tvg-name="Nickelodeon (Czech Republic)" tvg-logo="" group-title="News",Nickelodeon (Czech Republic)
-https://bdixbd.net/play/bv7n/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b4k2" tvg-name="MTV (India) (396p)" tvg-logo="" group-title="Music",MTV (India) (396p)
-https://bdixbd.net/play/b4k2/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bm83" tvg-name="Aastha Gujarati (720p)" tvg-logo="" group-title="Religious",Aastha Gujarati (720p)
-https://bdixbd.net/play/bm83/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bg2t" tvg-name="Disney Channel Latin America Center (1080p)" tvg-logo="" group-title="Kids",Disney Channel Latin America Center (1080p)
-https://bdixbd.net/play/bg2t/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bylb" tvg-name="Polsat JimJam (576p)" tvg-logo="" group-title="Kids",Polsat JimJam (576p)
-https://bdixbd.net/play/bylb/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bd4x" tvg-name="Ayush TV (576p)" tvg-logo="" group-title="Others",Ayush TV (576p)
-https://bdixbd.net/play/bd4x/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b56u" tvg-name="CT Decko (1080p)" tvg-logo="" group-title="Others",CT Decko (1080p)
-https://bdixbd.net/play/b56u/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bvkx" tvg-name="Nicktoons Arabia (1080i)" tvg-logo="" group-title="Kids",Nicktoons Arabia (1080i)
-https://bdixbd.net/play/bvkx/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bhle" tvg-name="Gyandarshan HD (576p)" tvg-logo="" group-title="Others",Gyandarshan HD (576p)
-https://bdixbd.net/play/bhle/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bwpc" tvg-name="CVR Health (576p)" tvg-logo="" group-title="Others",CVR Health (576p)
-https://bdixbd.net/play/bwpc/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b509" tvg-name="Amrita TV (720p)" tvg-logo="" group-title="Others",Amrita TV (720p)
-https://bdixbd.net/play/b509/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b7v7" tvg-name="Shubh Cinema TV (720p)" tvg-logo="" group-title="Movies",Shubh Cinema TV (720p)
-https://bdixbd.net/play/b7v7/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b01f" tvg-name="PTC Punjabi HD (1080p)" tvg-logo="" group-title="Others",PTC Punjabi HD (1080p)
-https://bdixbd.net/play/b01f/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="ba3q" tvg-name="Vanitha TV (576p)" tvg-logo="" group-title="Others",Vanitha TV (576p)
-https://bdixbd.net/play/ba3q/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b5wz" tvg-name="Nick/Comedy Central +1" tvg-logo="" group-title="Kids",Nick/Comedy Central +1
-https://bdixbd.net/play/b5wz/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bb5x" tvg-name="Star Maa Movies HD (720p)" tvg-logo="" group-title="Movies",Star Maa Movies HD (720p)
-https://bdixbd.net/play/bb5x/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b7a7" tvg-name="Ishwar Bhakti TV (576p)" tvg-logo="" group-title="Religious",Ishwar Bhakti TV (576p)
-https://bdixbd.net/play/b7a7/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bw36" tvg-name="FunBox (1080p)" tvg-logo="" group-title="Others",FunBox (1080p)
-https://bdixbd.net/play/bw36/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bbqo" tvg-name="Discovery Kids Latin America Chile (1080p)" tvg-logo="" group-title="Kids",Discovery Kids Latin America Chile (1080p)
-https://bdixbd.net/play/bbqo/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b3is" tvg-name="Star Pravah HD (720p)" tvg-logo="" group-title="Others",Star Pravah HD (720p)
-https://bdixbd.net/play/b3is/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bmuo" tvg-name="Soneri Cinema (360p)" tvg-logo="" group-title="Movies",Soneri Cinema (360p)
-https://bdixbd.net/play/bmuo/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="biu0" tvg-name="Stingray The Spa (1080p)" tvg-logo="" group-title="Others",Stingray The Spa (1080p)
-https://bdixbd.net/play/biu0/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bxfd" tvg-name="Disney International HD (1080p)" tvg-logo="" group-title="Kids",Disney International HD (1080p)
-https://bdixbd.net/play/bxfd/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bfux" tvg-name="Tabbar Hits (1080p)" tvg-logo="" group-title="Music",Tabbar Hits (1080p)
-https://bdixbd.net/play/bfux/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b86l" tvg-name="Stingray Classic Rock (1080p)" tvg-logo="" group-title="Others",Stingray Classic Rock (1080p)
-https://bdixbd.net/play/b86l/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b9fu" tvg-name="Asianet Movies (396p)" tvg-logo="" group-title="Movies",Asianet Movies (396p)
-https://bdixbd.net/play/b9fu/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bq97" tvg-name="Dangal 2 (720p)" tvg-logo="" group-title="Indian",Dangal 2 (720p)
-https://bdixbd.net/play/bq97/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b7qr" tvg-name="Nick Jr. (Czech Republic)" tvg-logo="" group-title="News",Nick Jr. (Czech Republic)
-https://bdixbd.net/play/b7qr/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bk86" tvg-name="Stingray DJAZZ (1080p)" tvg-logo="" group-title="Others",Stingray DJAZZ (1080p)
-https://bdixbd.net/play/bk86/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bltr" tvg-name="Tooncast (1080p)" tvg-logo="" group-title="Kids",Tooncast (1080p)
-https://bdixbd.net/play/bltr/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bnf6" tvg-name="Star Plus" tvg-logo="https://bdixbd.net/logos/Star%20Plus.png?v=1796144506946" group-title="Indian",Star Plus
-https://bdixbd.net/play/bnf6/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bjz2" tvg-name="Bein Xtra" tvg-logo="https://bdixbd.net/logos/Bein%20Xtra.png?v=1797101622637" group-title="Sports",Bein Xtra
-https://bdixbd.net/play/bjz2/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bc5w" tvg-name="T-Sports" tvg-logo="https://bdixbd.net/logos/T%20Sports%20HD.png?v=1796365900582" group-title="Sports",T-Sports
+https://bdixbd.net/play/bc5w/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
 #EXTINF:-1 tvg-id="bvzp" tvg-name="0001_TSPORTS" tvg-logo="https://bdixbd.net/logos/0001_TSPORTS.png?v=1797011427296" group-title="Sports",0001_TSPORTS
-https://bdixbd.net/play/bvzp/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+https://bdixbd.net/play/bvzp/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bxma" tvg-name="Hindi Khabar (1080p)" tvg-logo="" group-title="Others",Hindi Khabar (1080p)
-https://bdixbd.net/play/bxma/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bd18" tvg-name="POP TV" tvg-logo="https://bdixbd.net/logos/POP%20TV.png?v=1796834384477" group-title="Others",POP TV
+https://bdixbd.net/play/bd18/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b2bv" tvg-name="Live8" tvg-logo="" group-title="Others",Live8
+https://bdixbd.net/play/b2bv/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b04c" tvg-name="Planet Fun" tvg-logo="https://bdixbd.net/logos/Planet%20Fun.png?v=1796834384013" group-title="Others",Planet Fun
+https://bdixbd.net/play/b04c/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bg69" tvg-name="Live4" tvg-logo="" group-title="Others",Live4
+https://bdixbd.net/play/bg69/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="biq2" tvg-name="Live2" tvg-logo="" group-title="Others",Live2
+https://bdixbd.net/play/biq2/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b5vm" tvg-name="Live12" tvg-logo="" group-title="Others",Live12
+https://bdixbd.net/play/b5vm/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bc8t" tvg-name="Live6" tvg-logo="" group-title="Others",Live6
+https://bdixbd.net/play/bc8t/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bqoc" tvg-name="Capital TV" tvg-logo="https://bdixbd.net/logos/Capital%20TV.png?v=1796834388526" group-title="Others",Capital TV
+https://bdixbd.net/play/bqoc/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bgvl" tvg-name="Live14" tvg-logo="" group-title="Others",Live14
+https://bdixbd.net/play/bgvl/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bzmy" tvg-name="Duck TV" tvg-logo="" group-title="Kids",Duck TV
+https://bdixbd.net/play/bzmy/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
 #EXTINF:-1 tvg-id="bd8w" tvg-name="Nickelodeon (Hungary)" tvg-logo="" group-title="Kids",Nickelodeon (Hungary)
-https://bdixbd.net/play/bd8w/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+https://bdixbd.net/play/bd8w/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b3vn" tvg-name="Zee Business (1080p)" tvg-logo="" group-title="Others",Zee Business (1080p)
-https://bdixbd.net/play/b3vn/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bqcj" tvg-name="Mastiii (576p)" tvg-logo="" group-title="Music",Mastiii (576p)
+https://bdixbd.net/play/bqcj/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b1fc" tvg-name="Zee Delhi NCR Haryana (720p)" tvg-logo="" group-title="Others",Zee Delhi NCR Haryana (720p)
-https://bdixbd.net/play/b1fc/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bdcm" tvg-name="News18 India (1080p)" tvg-logo="" group-title="News",News18 India (1080p)
+https://bdixbd.net/play/bdcm/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b4rj" tvg-name="Zee Kannada News (720p)" tvg-logo="" group-title="News",Zee Kannada News (720p)
-https://bdixbd.net/play/b4rj/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b86l" tvg-name="Stingray Classic Rock (1080p)" tvg-logo="" group-title="Others",Stingray Classic Rock (1080p)
+https://bdixbd.net/play/b86l/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bs79" tvg-name="Minimax CEE (576p)" tvg-logo="" group-title="Others",Minimax CEE (576p)
-https://bdixbd.net/play/bs79/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bq98" tvg-name="Memorias TV Toons (1080p)" tvg-logo="" group-title="Kids",Memorias TV Toons (1080p)
+https://bdixbd.net/play/bq98/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bi3w" tvg-name="Sana Plus (1080p)" tvg-logo="" group-title="Others",Sana Plus (1080p)
-https://bdixbd.net/play/bi3w/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bi0j" tvg-name="Disney Channel (Hungary)" tvg-logo="" group-title="Kids",Disney Channel (Hungary)
+https://bdixbd.net/play/bi0j/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bxdn" tvg-name="Pankh (360p)" tvg-logo="" group-title="Others",Pankh (360p)
-https://bdixbd.net/play/bxdn/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bnn4" tvg-name="Cartoon Network CEE Bulgary" tvg-logo="" group-title="Kids",Cartoon Network CEE Bulgary
+https://bdixbd.net/play/bnn4/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bpp1" tvg-name="News18 Bihar Jharkhand (1080p)" tvg-logo="" group-title="News",News18 Bihar Jharkhand (1080p)
-https://bdixbd.net/play/bpp1/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bv4y" tvg-name="ATN Bangla UK (576p)" tvg-logo="" group-title="Bangla",ATN Bangla UK (576p)
+https://bdixbd.net/play/bv4y/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bn5f" tvg-name="NDTV India (1080p)" tvg-logo="" group-title="News",NDTV India (1080p)
-https://bdixbd.net/play/bn5f/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bq9d" tvg-name="Nicktoons (Romania) (576p)" tvg-logo="" group-title="Kids",Nicktoons (Romania) (576p)
+https://bdixbd.net/play/bq9d/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="ba2q" tvg-name="Bhakti Sagar (576p)" tvg-logo="" group-title="Religious",Bhakti Sagar (576p)
-https://bdixbd.net/play/ba2q/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b9vv" tvg-name="Pratham Khabar 24x7 (576p)" tvg-logo="" group-title="Others",Pratham Khabar 24x7 (576p)
+https://bdixbd.net/play/b9vv/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b2p7" tvg-name="Nickelodeon (United States) (1080p) [Not 24/7]" tvg-logo="" group-title="Kids",Nickelodeon (United States) (1080p) [Not 24/7]
-https://bdixbd.net/play/b2p7/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b7a7" tvg-name="Ishwar Bhakti TV (576p)" tvg-logo="" group-title="Religious",Ishwar Bhakti TV (576p)
+https://bdixbd.net/play/b7a7/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bkf3" tvg-name="India Today (1080p)" tvg-logo="" group-title="News",India Today (1080p)
-https://bdixbd.net/play/bkf3/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="buud" tvg-name="PTC Music (720p)" tvg-logo="" group-title="Music",PTC Music (720p)
+https://bdixbd.net/play/buud/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bn63" tvg-name="Citi Channel Online (720p)" tvg-logo="" group-title="Others",Citi Channel Online (720p)
+https://bdixbd.net/play/bn63/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bbgj" tvg-name="Cartoonito CEE Czechia" tvg-logo="" group-title="Kids",Cartoonito CEE Czechia
+https://bdixbd.net/play/bbgj/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bjhl" tvg-name="JimJam" tvg-logo="" group-title="Kids",JimJam
+https://bdixbd.net/play/bjhl/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
 #EXTINF:-1 tvg-id="b10k" tvg-name="News 21 Bangla TV (1080p)" tvg-logo="" group-title="News",News 21 Bangla TV (1080p)
-https://bdixbd.net/play/b10k/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+https://bdixbd.net/play/b10k/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bjad" tvg-name="Mahaa Bhakti (1080p)" tvg-logo="" group-title="Religious",Mahaa Bhakti (1080p)
-https://bdixbd.net/play/bjad/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bq97" tvg-name="Dangal 2 (720p)" tvg-logo="" group-title="Indian",Dangal 2 (720p)
+https://bdixbd.net/play/bq97/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bc5w" tvg-name="T-Sports" tvg-logo="https://bdixbd.net/logos/T%20Sports%20HD.png?v=1796365900582" group-title="Sports",T-Sports
-https://bdixbd.net/play/bc5w/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b7ao" tvg-name="Kidzone Pakistan" tvg-logo="" group-title="Others",Kidzone Pakistan
+https://bdixbd.net/play/b7ao/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bvik" tvg-name="SonyMoviesHD" tvg-logo="" group-title="Movies",SonyMoviesHD
-https://bdixbd.net/play/bvik/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bjqo" tvg-name="Disney Channel (Bulgaria) (576i)" tvg-logo="" group-title="Kids",Disney Channel (Bulgaria) (576i)
+https://bdixbd.net/play/bjqo/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b2d5" tvg-name="BBC World" tvg-logo="https://bdixbd.net/logos/BBC%20World.png?v=1796453448635" group-title="News",BBC World
-https://bdixbd.net/play/b2d5/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bft9" tvg-name="Kairali We (576p)" tvg-logo="" group-title="Others",Kairali We (576p)
+https://bdixbd.net/play/bft9/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="birj" tvg-name="SRK TV" tvg-logo="https://bdixbd.net/logos/SRK%20TV.jpg?v=1796144506160" group-title="Others",SRK TV
-https://bdixbd.net/play/birj/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b3vq" tvg-name="Malabar Plus (720p)" tvg-logo="" group-title="Others",Malabar Plus (720p)
+https://bdixbd.net/play/b3vq/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bw71" tvg-name="Enterr10 Bangla" tvg-logo="https://bdixbd.net/logos/Enterr10%20Bangla.png?v=1796144505588" group-title="Bangla",Enterr10 Bangla
-https://bdixbd.net/play/bw71/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="brm7" tvg-name="CTV (India) (1080p)" tvg-logo="" group-title="Others",CTV (India) (1080p)
+https://bdixbd.net/play/brm7/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bzhm" tvg-name="Pogo" tvg-logo="https://bdixbd.net/logos/Pogo.png?v=1796144509969" group-title="Kids",Pogo
-https://bdixbd.net/play/bzhm/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bc06" tvg-name="Colors Tamil HD (720p)" tvg-logo="" group-title="Indian",Colors Tamil HD (720p)
+https://bdixbd.net/play/bc06/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b826" tvg-name="Star Sports 2 DL" tvg-logo="https://bdixbd.net/logos/Star%20Sports%202%20DL.jpg?v=1796455607138" group-title="Sports",Star Sports 2 DL
-https://bdixbd.net/play/b826/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bxma" tvg-name="Hindi Khabar (1080p)" tvg-logo="" group-title="Others",Hindi Khabar (1080p)
+https://bdixbd.net/play/bxma/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bd9n" tvg-name="HITS MOVIES" tvg-logo="https://bdixbd.net/logos/HITS%20MOVIES.png?v=1796144512156" group-title="Music",HITS MOVIES
-https://bdixbd.net/play/bd9n/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b7v7" tvg-name="Shubh Cinema TV (720p)" tvg-logo="" group-title="Movies",Shubh Cinema TV (720p)
+https://bdixbd.net/play/b7v7/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="befu" tvg-name="Cartoon Network" tvg-logo="https://bdixbd.net/logos/Cartoon%20Network.png?v=1796144507796" group-title="Kids",Cartoon Network
-https://bdixbd.net/play/befu/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bbem" tvg-name="Boomerang (United Kingdom) (1080p)" tvg-logo="" group-title="Kids",Boomerang (United Kingdom) (1080p)
+https://bdixbd.net/play/bbem/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bf0w" tvg-name="Sun Bangla HD" tvg-logo="https://bdixbd.net/logos/Sun%20Bangla%20HD.png?v=1796144511040" group-title="Bangla",Sun Bangla HD
-https://bdixbd.net/play/bf0w/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bg1a" tvg-name="News18 Gujarati (1080p)" tvg-logo="" group-title="News",News18 Gujarati (1080p)
+https://bdixbd.net/play/bg1a/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bdn8" tvg-name="Cartoon Network (United Kingdom) (1080p)" tvg-logo="" group-title="Kids",Cartoon Network (United Kingdom) (1080p)
-https://bdixbd.net/play/bdn8/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b4vi" tvg-name="Apna Punjab TV (India) (576p)" tvg-logo="" group-title="Others",Apna Punjab TV (India) (576p)
+https://bdixbd.net/play/b4vi/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bl5k" tvg-name="Animal Planet" tvg-logo="https://bdixbd.net/logos/Animal%20Planet.png?v=1796268269459" group-title="Documentary",Animal Planet
-https://bdixbd.net/play/bl5k/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bkr3" tvg-name="Stingray Naturescape (1080p)" tvg-logo="" group-title="Documentary",Stingray Naturescape (1080p)
+https://bdixbd.net/play/bkr3/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="brk2" tvg-name="Sony Sports 2" tvg-logo="https://bdixbd.net/logos/Sony%20Sports%202.jpg?v=1796455607138" group-title="Sports",Sony Sports 2
-https://bdixbd.net/play/brk2/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b6ye" tvg-name="Punjabi Music HD (720p)" tvg-logo="" group-title="Music",Punjabi Music HD (720p)
+https://bdixbd.net/play/b6ye/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bqii" tvg-name="Star Sports Select 2 HD" tvg-logo="https://bdixbd.net/logos/Star%20Sports%20Select%202%20HD.png?v=1796144511736" group-title="Sports",Star Sports Select 2 HD
-https://bdixbd.net/play/bqii/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="brdd" tvg-name="Disney Channel (Czech Republic)" tvg-logo="" group-title="News",Disney Channel (Czech Republic)
+https://bdixbd.net/play/brdd/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bzpm" tvg-name="ThePapare 2" tvg-logo="https://bdixbd.net/logos/ThePapare%202.png?v=1796144506924" group-title="Sports",ThePapare 2
-https://bdixbd.net/play/bzpm/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b2sw" tvg-name="Sonar Bangla (360p)" tvg-logo="" group-title="Bangla",Sonar Bangla (360p)
+https://bdixbd.net/play/b2sw/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bnw9" tvg-name="Ruposhi Bangla" tvg-logo="https://bdixbd.net/logos/Ruposhi%20Bangla.png?v=1796453448520" group-title="Bangla",Ruposhi Bangla
-https://bdixbd.net/play/bnw9/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bvsy" tvg-name="News 24 (India) (720p)" tvg-logo="" group-title="News",News 24 (India) (720p)
+https://bdixbd.net/play/bvsy/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b164" tvg-name="Discovery Science" tvg-logo="https://bdixbd.net/logos/Discovery%20Science.png?v=1796144514455" group-title="Documentary",Discovery Science
-https://bdixbd.net/play/b164/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b3sk" tvg-name="Stingray Easy Listening (1080p)" tvg-logo="" group-title="Others",Stingray Easy Listening (1080p)
+https://bdixbd.net/play/b3sk/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bk2f" tvg-name="Star Gold Romance" tvg-logo="https://bdixbd.net/logos/star%20gold%20romance.png?v=1796453448521" group-title="Movies",Star Gold Romance
-https://bdixbd.net/play/bk2f/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bjo7" tvg-name="RT India (1080p)" tvg-logo="" group-title="News",RT India (1080p)
+https://bdixbd.net/play/bjo7/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bkb1" tvg-name="ThePapare 1" tvg-logo="https://bdixbd.net/logos/ThePapare%201.png?v=1796144506687" group-title="Sports",ThePapare 1
-https://bdixbd.net/play/bkb1/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bc35" tvg-name="Cartoonito (United Kingdom) (576p)" tvg-logo="" group-title="Kids",Cartoonito (United Kingdom) (576p)
+https://bdixbd.net/play/bc35/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bvg4" tvg-name="Star Sports Select 1 HD" tvg-logo="https://bdixbd.net/logos/Star%20Sports%20Select%201%20HD.png?v=1796144511684" group-title="Sports",Star Sports Select 1 HD
-https://bdixbd.net/play/bvg4/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bjh1" tvg-name="Cartoon Network CEE Ukraine (576p)" tvg-logo="" group-title="Kids",Cartoon Network CEE Ukraine (576p)
+https://bdixbd.net/play/bjh1/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b9rz" tvg-name="Ten Cricket" tvg-logo="https://bdixbd.net/logos/Ten%20Cricket.png?v=1796144506173" group-title="Sports",Ten Cricket
-https://bdixbd.net/play/b9rz/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bn0p" tvg-name="Cartoonito CEE Bulgary" tvg-logo="" group-title="Kids",Cartoonito CEE Bulgary
+https://bdixbd.net/play/bn0p/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="by7c" tvg-name="CNN" tvg-logo="https://bdixbd.net/logos/CNN.png?v=1796144505963" group-title="News",CNN
-https://bdixbd.net/play/by7c/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bv6f" tvg-name="Apna Punjab TV (Canada) (720p)" tvg-logo="" group-title="Others",Apna Punjab TV (Canada) (720p)
+https://bdixbd.net/play/bv6f/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b2n8" tvg-name="Eurosport" tvg-logo="https://bdixbd.net/logos/Eurosport%20HD.png?v=1796453448522" group-title="Sports",Eurosport
-https://bdixbd.net/play/b2n8/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="blts" tvg-name="TV2 Kids" tvg-logo="" group-title="Kids",TV2 Kids
+https://bdixbd.net/play/blts/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bu0z" tvg-name="Sony Sports  Ten 1" tvg-logo="https://bdixbd.net/logos/Sony%20Sports%20Ten%201.png?v=1796144505608" group-title="Sports",Sony Sports  Ten 1
-https://bdixbd.net/play/bu0z/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bvrh" tvg-name="The Movie Club (1080p)" tvg-logo="" group-title="Movies",The Movie Club (1080p)
+https://bdixbd.net/play/bvrh/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bkdd" tvg-name="Sony SET HD" tvg-logo="https://bdixbd.net/logos/Sony%20SET%20HD.jpg?v=1796453448521" group-title="Others",Sony SET HD
-https://bdixbd.net/play/bkdd/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bw36" tvg-name="FunBox (1080p)" tvg-logo="" group-title="Others",FunBox (1080p)
+https://bdixbd.net/play/bw36/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b8dc" tvg-name="UDP 229.2.1.37:3000" tvg-logo="" group-title="Others",UDP 229.2.1.37:3000
-https://bdixbd.net/play/b8dc/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="big2" tvg-name="The Jungle Book (1080p)" tvg-logo="" group-title="Others",The Jungle Book (1080p)
+https://bdixbd.net/play/big2/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bg3n" tvg-name="HBO HD" tvg-logo="https://bdixbd.net/logos/HBO%20HD.png?v=1796144506029" group-title="Movies",HBO HD
-https://bdixbd.net/play/bg3n/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bk9x" tvg-name="Gulli (1080p)" tvg-logo="" group-title="Others",Gulli (1080p)
+https://bdixbd.net/play/bk9x/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bsft" tvg-name="Nickelodeon" tvg-logo="https://bdixbd.net/logos/Nickelodeon.png?v=1796144509419" group-title="Kids",Nickelodeon
-https://bdixbd.net/play/bsft/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bkjw" tvg-name="Punjabi Hits (1080p)" tvg-logo="" group-title="Music",Punjabi Hits (1080p)
+https://bdixbd.net/play/bkjw/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b8sx" tvg-name="Zee TV" tvg-logo="https://bdixbd.net/logos/Zee%20TV.png?v=1796144511383" group-title="Indian",Zee TV
-https://bdixbd.net/play/b8sx/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bbqo" tvg-name="Discovery Kids Latin America Chile (1080p)" tvg-logo="" group-title="Kids",Discovery Kids Latin America Chile (1080p)
+https://bdixbd.net/play/bbqo/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bpu8" tvg-name="SKYNET SPORTS" tvg-logo="https://bdixbd.net/logos/SKYNET%20SPORTS.png?v=1796144511670" group-title="Sports",SKYNET SPORTS
-https://bdixbd.net/play/bpu8/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="br4h" tvg-name="Kolyokklub" tvg-logo="" group-title="Others",Kolyokklub
+https://bdixbd.net/play/br4h/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b88c" tvg-name="Hits" tvg-logo="https://bdixbd.net/logos/Hits.png?v=1796144512404" group-title="Music",Hits
-https://bdixbd.net/play/b88c/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b509" tvg-name="Amrita TV (720p)" tvg-logo="" group-title="Others",Amrita TV (720p)
+https://bdixbd.net/play/b509/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bwje" tvg-name="Sony Sab" tvg-logo="https://bdixbd.net/logos/Sony%20SAB.png?v=1796453448633" group-title="Indian",Sony Sab
-https://bdixbd.net/play/bwje/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b4d2" tvg-name="Nick Jr. (Romania) (576i)" tvg-logo="" group-title="Kids",Nick Jr. (Romania) (576i)
+https://bdixbd.net/play/b4d2/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bk75" tvg-name="Nicktoons (United States) (720p)" tvg-logo="" group-title="Kids",Nicktoons (United States) (720p)
+https://bdixbd.net/play/bk75/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bfam" tvg-name="Zee News (1080p)" tvg-logo="" group-title="News",Zee News (1080p)
+https://bdixbd.net/play/bfam/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bpot" tvg-name="CCTV-14 HD (1080p)" tvg-logo="" group-title="Others",CCTV-14 HD (1080p)
+https://bdixbd.net/play/bpot/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bscf" tvg-name="NTV Telugu (1080p)" tvg-logo="" group-title="Bangla",NTV Telugu (1080p)
+https://bdixbd.net/play/bscf/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bnyd" tvg-name="News18 Rajasthan (1080p)" tvg-logo="" group-title="News",News18 Rajasthan (1080p)
+https://bdixbd.net/play/bnyd/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bwux" tvg-name="Colors Kannada HD (1080i)" tvg-logo="" group-title="Indian",Colors Kannada HD (1080i)
+https://bdixbd.net/play/bwux/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bzag" tvg-name="Suriyan TV (576p)" tvg-logo="" group-title="Others",Suriyan TV (576p)
+https://bdixbd.net/play/bzag/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="by66" tvg-name="Pulari TV (576p)" tvg-logo="" group-title="Others",Pulari TV (576p)
+https://bdixbd.net/play/by66/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bw0p" tvg-name="Zee Madhya Pradesh Chhattisgarh (720p)" tvg-logo="" group-title="Others",Zee Madhya Pradesh Chhattisgarh (720p)
+https://bdixbd.net/play/bw0p/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b7bf" tvg-name="B4U Music (576p)" tvg-logo="" group-title="Music",B4U Music (576p)
+https://bdixbd.net/play/b7bf/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bv7n" tvg-name="Nickelodeon (Czech Republic)" tvg-logo="" group-title="News",Nickelodeon (Czech Republic)
+https://bdixbd.net/play/bv7n/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b29t" tvg-name="Star Maa HD (720p)" tvg-logo="" group-title="Others",Star Maa HD (720p)
+https://bdixbd.net/play/b29t/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bkf3" tvg-name="India Today (1080p)" tvg-logo="" group-title="News",India Today (1080p)
+https://bdixbd.net/play/bkf3/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bfm9" tvg-name="Asianet HD (1080p)" tvg-logo="" group-title="Indian",Asianet HD (1080p)
+https://bdixbd.net/play/bfm9/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bi80" tvg-name="Discovery Kids Latin America (1080p)" tvg-logo="" group-title="Kids",Discovery Kids Latin America (1080p)
+https://bdixbd.net/play/bi80/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bbgn" tvg-name="Aastha Telugu (720p)" tvg-logo="" group-title="Religious",Aastha Telugu (720p)
+https://bdixbd.net/play/bbgn/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="ba2q" tvg-name="Bhakti Sagar (576p)" tvg-logo="" group-title="Religious",Bhakti Sagar (576p)
+https://bdixbd.net/play/ba2q/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bisw" tvg-name="ETV Beats (1080p)" tvg-logo="" group-title="Others",ETV Beats (1080p)
+https://bdixbd.net/play/bisw/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b3is" tvg-name="Star Pravah HD (720p)" tvg-logo="" group-title="Others",Star Pravah HD (720p)
+https://bdixbd.net/play/b3is/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bolx" tvg-name="Punjabi Shorts (1080p)" tvg-logo="" group-title="Others",Punjabi Shorts (1080p)
+https://bdixbd.net/play/bolx/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bttj" tvg-name="Hindi Hits SD (1080p)" tvg-logo="" group-title="Music",Hindi Hits SD (1080p)
+https://bdixbd.net/play/bttj/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bs79" tvg-name="Minimax CEE (576p)" tvg-logo="" group-title="Others",Minimax CEE (576p)
+https://bdixbd.net/play/bs79/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bnun" tvg-name="Disney Jr. Latin America South (1080p)" tvg-logo="" group-title="Kids",Disney Jr. Latin America South (1080p)
+https://bdixbd.net/play/bnun/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b2gq" tvg-name="Epic Bharat Digital (1080p)" tvg-logo="" group-title="Others",Epic Bharat Digital (1080p)
+https://bdixbd.net/play/b2gq/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bw7r" tvg-name="Vision (India) (576p)" tvg-logo="" group-title="Others",Vision (India) (576p)
+https://bdixbd.net/play/bw7r/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bbzw" tvg-name="JimJam Czechia" tvg-logo="" group-title="Kids",JimJam Czechia
+https://bdixbd.net/play/bbzw/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="by1g" tvg-name="KTV Bangla (1080p)" tvg-logo="" group-title="Bangla",KTV Bangla (1080p)
+https://bdixbd.net/play/by1g/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bg2t" tvg-name="Disney Channel Latin America Center (1080p)" tvg-logo="" group-title="Kids",Disney Channel Latin America Center (1080p)
+https://bdixbd.net/play/bg2t/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bovz" tvg-name="South Station (1080p)" tvg-logo="" group-title="Others",South Station (1080p)
+https://bdixbd.net/play/bovz/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bpp1" tvg-name="News18 Bihar Jharkhand (1080p)" tvg-logo="" group-title="News",News18 Bihar Jharkhand (1080p)
+https://bdixbd.net/play/bpp1/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bawa" tvg-name="Disney Channel Latin America Mexico (720p)" tvg-logo="" group-title="Kids",Disney Channel Latin America Mexico (720p)
+https://bdixbd.net/play/bawa/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bndv" tvg-name="ETV Music (1080p)" tvg-logo="" group-title="Music",ETV Music (1080p)
+https://bdixbd.net/play/bndv/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bt9h" tvg-name="Starz Kids & Family (1080p)" tvg-logo="" group-title="Kids",Starz Kids & Family (1080p)
+https://bdixbd.net/play/bt9h/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="byau" tvg-name="Nickelodeon Latin America (1080p)" tvg-logo="" group-title="Kids",Nickelodeon Latin America (1080p)
+https://bdixbd.net/play/byau/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b2a9" tvg-name="Aaryaa TV (1080p)" tvg-logo="" group-title="Others",Aaryaa TV (1080p)
+https://bdixbd.net/play/b2a9/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bvs3" tvg-name="Zee 24 Taas (720p)" tvg-logo="" group-title="Others",Zee 24 Taas (720p)
+https://bdixbd.net/play/bvs3/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="blfr" tvg-name="PTC Punjabi Gold (1080p)" tvg-logo="" group-title="Others",PTC Punjabi Gold (1080p)
+https://bdixbd.net/play/blfr/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="br3k" tvg-name="ZB Bhakti (720p)" tvg-logo="" group-title="Religious",ZB Bhakti (720p)
+https://bdixbd.net/play/br3k/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b2i3" tvg-name="Total Bhakti (1080p)" tvg-logo="" group-title="Religious",Total Bhakti (1080p)
+https://bdixbd.net/play/b2i3/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="btjj" tvg-name="Disney Channel (Poland) HD (1080p)" tvg-logo="" group-title="Kids",Disney Channel (Poland) HD (1080p)
+https://bdixbd.net/play/btjj/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b2yz" tvg-name="DD Sports (1080p)" tvg-logo="" group-title="Sports",DD Sports (1080p)
+https://bdixbd.net/play/b2yz/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bwav" tvg-name="Nickelodeon (Bulgaria)" tvg-logo="" group-title="Kids",Nickelodeon (Bulgaria)
+https://bdixbd.net/play/bwav/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bonx" tvg-name="Malappuram Cable Vision (1080p)" tvg-logo="" group-title="Others",Malappuram Cable Vision (1080p)
+https://bdixbd.net/play/bonx/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
 #EXTINF:-1 tvg-id="b4mx" tvg-name="Swantham (576p)" tvg-logo="" group-title="Others",Swantham (576p)
-https://bdixbd.net/play/b4mx/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+https://bdixbd.net/play/b4mx/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b7zx" tvg-name="Nick Jr." tvg-logo="https://bdixbd.net/logos/Nick%20Jr..png?v=1796453448520" group-title="Kids",Nick Jr.
-https://bdixbd.net/play/b7zx/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bhle" tvg-name="Gyandarshan HD (576p)" tvg-logo="" group-title="Others",Gyandarshan HD (576p)
+https://bdixbd.net/play/bhle/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bhg2" tvg-name="Colors Infinity HD" tvg-logo="https://bdixbd.net/logos/Colors%20Infinity%20HD.png?v=1796144513640" group-title="Indian",Colors Infinity HD
-https://bdixbd.net/play/bhg2/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bn4p" tvg-name="123TV (480p)" tvg-logo="" group-title="Others",123TV (480p)
+https://bdixbd.net/play/bn4p/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bqak" tvg-name="STar Spor 3" tvg-logo="https://bdixbd.net/logos/STar%20Spor%203.jpg?v=1796455607138" group-title="Others",STar Spor 3
-https://bdixbd.net/play/bqak/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bz03" tvg-name="Disney Jr. Latin America North HD (1080p)" tvg-logo="" group-title="Kids",Disney Jr. Latin America North HD (1080p)
+https://bdixbd.net/play/bz03/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b7ub" tvg-name="Colors Bangla HD" tvg-logo="https://bdixbd.net/logos/Colors%20Bangla%20HD.png?v=1796144512937" group-title="Bangla",Colors Bangla HD
-https://bdixbd.net/play/b7ub/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b1fc" tvg-name="Zee Delhi NCR Haryana (720p)" tvg-logo="" group-title="Others",Zee Delhi NCR Haryana (720p)
+https://bdixbd.net/play/b1fc/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="ba8x" tvg-name="Star Sports 1 Hindi - Rs 19.00" tvg-logo="https://bdixbd.net/logos/Star%20Sports%201%20Hindi%20-%20Rs%2019.00.jpg?v=1796455607138" group-title="Sports",Star Sports 1 Hindi - Rs 19.00
-https://bdixbd.net/play/ba8x/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bjbp" tvg-name="Aastha HD (720p)" tvg-logo="" group-title="Religious",Aastha HD (720p)
+https://bdixbd.net/play/bjbp/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bnbe" tvg-name="Jalsha Movies HD" tvg-logo="https://bdixbd.net/logos/Jalsha%20Movies%20HD.png?v=1796144513206" group-title="Movies",Jalsha Movies HD
-https://bdixbd.net/play/bnbe/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bsnc" tvg-name="Darshan 24 (576p)" tvg-logo="" group-title="Others",Darshan 24 (576p)
+https://bdixbd.net/play/bsnc/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bb6y" tvg-name="Zee Cinema HD" tvg-logo="https://bdixbd.net/logos/Zee%20Cinema%20HD.png?v=1796268269317" group-title="Movies",Zee Cinema HD
-https://bdixbd.net/play/bb6y/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bfjv" tvg-name="Aastha Bhajan (720p)" tvg-logo="" group-title="Religious",Aastha Bhajan (720p)
+https://bdixbd.net/play/bfjv/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bgfd" tvg-name="Ananda TV" tvg-logo="https://bdixbd.net/logos/Ananda%20TV.png?v=1796834311651" group-title="Bangla",Ananda TV
-https://bdixbd.net/play/bgfd/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b6ct" tvg-name="ETV Cinema HD (1080p)" tvg-logo="" group-title="Movies",ETV Cinema HD (1080p)
+https://bdixbd.net/play/b6ct/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bjpl" tvg-name="Travelxp HD" tvg-logo="https://bdixbd.net/logos/Travelxp%20HD.png?v=1796144511301" group-title="Documentary",Travelxp HD
-https://bdixbd.net/play/bjpl/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bj5p" tvg-name="Punjabi TV (720p)" tvg-logo="" group-title="Others",Punjabi TV (720p)
+https://bdixbd.net/play/bj5p/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bwkj" tvg-name="MYTV HD" tvg-logo="https://bdixbd.net/logos/MYTV%20HD.png?v=1796834302786" group-title="Bangla",MYTV HD
-https://bdixbd.net/play/bwkj/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bh4e" tvg-name="ZB Music (720p)" tvg-logo="" group-title="Music",ZB Music (720p)
+https://bdixbd.net/play/bh4e/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bkde" tvg-name="WWE 24*7" tvg-logo="https://bdixbd.net/logos/WWE%2024%207.png?v=1796144506450" group-title="Sports",WWE 24*7
-https://bdixbd.net/play/bkde/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bvwt" tvg-name="PLUSPLUS" tvg-logo="" group-title="Others",PLUSPLUS
+https://bdixbd.net/play/bvwt/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bi0h" tvg-name="sun tv tamil" tvg-logo="https://bdixbd.net/logos/sun%20tv%20tamil.jpg?v=1796453448521" group-title="Indian",sun tv tamil
-https://bdixbd.net/play/bi0h/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b5wz" tvg-name="Nick/Comedy Central +1" tvg-logo="" group-title="Kids",Nick/Comedy Central +1
+https://bdixbd.net/play/b5wz/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b444" tvg-name="TEN 3" tvg-logo="https://bdixbd.net/logos/TEN%203.png?v=1796144511312" group-title="Sports",TEN 3
-https://bdixbd.net/play/b444/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bt9s" tvg-name="Times Now Navbharat (1080p)" tvg-logo="" group-title="News",Times Now Navbharat (1080p)
+https://bdixbd.net/play/bt9s/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bis3" tvg-name="Maasranga TV HD" tvg-logo="https://bdixbd.net/logos/Maasranga%20TV%20HD.png?v=1796834304780" group-title="Bangla",Maasranga TV HD
-https://bdixbd.net/play/bis3/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b2p7" tvg-name="Nickelodeon (United States) (1080p) [Not 24/7]" tvg-logo="" group-title="Kids",Nickelodeon (United States) (1080p) [Not 24/7]
+https://bdixbd.net/play/b2p7/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b2x8" tvg-name="Ekushey TV" tvg-logo="https://bdixbd.net/logos/Ekushey%20TV.png?v=1796834300751" group-title="Bangla",Ekushey TV
-https://bdixbd.net/play/b2x8/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bdqt" tvg-name="Wayanad Vision Movies (720p)" tvg-logo="" group-title="Movies",Wayanad Vision Movies (720p)
+https://bdixbd.net/play/bdqt/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b3wv" tvg-name="Gazi Tv HD" tvg-logo="https://bdixbd.net/logos/Gazi%20Tv%20HD.png?v=1796365900965" group-title="Sports",Gazi Tv HD
-https://bdixbd.net/play/b3wv/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bkb6" tvg-name="Zee Uttar Pradesh/Uttarakhand (720p)" tvg-logo="" group-title="Others",Zee Uttar Pradesh/Uttarakhand (720p)
+https://bdixbd.net/play/bkb6/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bk0c" tvg-name="T Sports HD" tvg-logo="https://bdixbd.net/logos/T%20Sports%20HD.png?v=1796365900582" group-title="Sports",T Sports HD
-https://bdixbd.net/play/bk0c/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bylb" tvg-name="Polsat JimJam (576p)" tvg-logo="" group-title="Kids",Polsat JimJam (576p)
+https://bdixbd.net/play/bylb/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b0th" tvg-name="SUPER HIT" tvg-logo="https://bdixbd.net/logos/SUPER%20HIT.png?v=1796453448521" group-title="Others",SUPER HIT
-https://bdixbd.net/play/b0th/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b3ee" tvg-name="Anand TV (India) (1080p)" tvg-logo="" group-title="Others",Anand TV (India) (1080p)
+https://bdixbd.net/play/b3ee/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="blui" tvg-name="Hum Sitary" tvg-logo="https://bdixbd.net/logos/Hum%20Sitary.jpg?v=1796455181260" group-title="Pakistani",Hum Sitary
-https://bdixbd.net/play/blui/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="be1i" tvg-name="Tooncast Brazil (720p)" tvg-logo="" group-title="Kids",Tooncast Brazil (720p)
+https://bdixbd.net/play/be1i/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bzkc" tvg-name="ITV24" tvg-logo="" group-title="Others",ITV24
-https://bdixbd.net/play/bzkc/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b3t6" tvg-name="Bollywood Masala (1080p)" tvg-logo="" group-title="Others",Bollywood Masala (1080p)
+https://bdixbd.net/play/b3t6/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bi5f" tvg-name="DBC NEWS" tvg-logo="https://bdixbd.net/logos/DBC%20NEWS.png?v=1796834307135" group-title="News",DBC NEWS
-https://bdixbd.net/play/bi5f/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bjad" tvg-name="Mahaa Bhakti (1080p)" tvg-logo="" group-title="Religious",Mahaa Bhakti (1080p)
+https://bdixbd.net/play/bjad/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bnoj" tvg-name="BanglaTV HD" tvg-logo="https://bdixbd.net/logos/BanglaTV%20HD.png?v=1796834309054" group-title="Bangla",BanglaTV HD
-https://bdixbd.net/play/bnoj/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b6fp" tvg-name="Aastha Prime 1 (720p)" tvg-logo="" group-title="Religious",Aastha Prime 1 (720p)
+https://bdixbd.net/play/b6fp/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b62l" tvg-name="Sony Pix" tvg-logo="https://bdixbd.net/logos/Sony%20Pix.png?v=1796457063553" group-title="Movies",Sony Pix
-https://bdixbd.net/play/b62l/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="blit" tvg-name="ZB Cartoon (1080p)" tvg-logo="" group-title="Kids",ZB Cartoon (1080p)
+https://bdixbd.net/play/blit/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b89v" tvg-name="Channel I HD" tvg-logo="" group-title="Bangla",Channel I HD
-https://bdixbd.net/play/b89v/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bxiv" tvg-name="ETV Life (1080p)" tvg-logo="" group-title="Others",ETV Life (1080p)
+https://bdixbd.net/play/bxiv/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bbmq" tvg-name="Rtv HD" tvg-logo="https://bdixbd.net/logos/Rtv%20HD.png?v=1796834301946" group-title="Bangla",Rtv HD
-https://bdixbd.net/play/bbmq/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bkz5" tvg-name="Zee Telugu News (720p)" tvg-logo="" group-title="News",Zee Telugu News (720p)
+https://bdixbd.net/play/bkz5/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bqqy" tvg-name="Star Jalsha HD - Rs 25.00" tvg-logo="https://bdixbd.net/logos/Star%20Jalsha%20HD%20-%20Rs%2025.00.jpg?v=1796455024141" group-title="Bangla",Star Jalsha HD - Rs 25.00
-https://bdixbd.net/play/bqqy/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b37t" tvg-name="CBBC HD [Not 24/7]" tvg-logo="" group-title="Others",CBBC HD [Not 24/7]
+https://bdixbd.net/play/b37t/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bltr" tvg-name="Tooncast (1080p)" tvg-logo="" group-title="Kids",Tooncast (1080p)
+https://bdixbd.net/play/bltr/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b1bb" tvg-name="Mazhavil Manorama (576p)" tvg-logo="" group-title="Others",Mazhavil Manorama (576p)
+https://bdixbd.net/play/b1bb/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bmvg" tvg-name="Zee 24 Kalak (720p)" tvg-logo="" group-title="Others",Zee 24 Kalak (720p)
+https://bdixbd.net/play/bmvg/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bcex" tvg-name="Kabaddi 24x7 (720p)" tvg-logo="" group-title="Others",Kabaddi 24x7 (720p)
+https://bdixbd.net/play/bcex/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="blx8" tvg-name="Nick Jr. (Italy) (720p)" tvg-logo="" group-title="Kids",Nick Jr. (Italy) (720p)
+https://bdixbd.net/play/blx8/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bpyp" tvg-name="Cartoon Network (Turkiye)" tvg-logo="" group-title="Kids",Cartoon Network (Turkiye)
+https://bdixbd.net/play/bpyp/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bbkg" tvg-name="Disney Junior (Czech Republic)" tvg-logo="" group-title="News",Disney Junior (Czech Republic)
+https://bdixbd.net/play/bbkg/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bmvr" tvg-name="MK Six (576p)" tvg-logo="" group-title="Others",MK Six (576p)
+https://bdixbd.net/play/bmvr/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="br9e" tvg-name="Boomerang (France) HD (720p)" tvg-logo="" group-title="Kids",Boomerang (France) HD (720p)
+https://bdixbd.net/play/br9e/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bm79" tvg-name="News18 Urdu (1080p)" tvg-logo="" group-title="News",News18 Urdu (1080p)
+https://bdixbd.net/play/bm79/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b6x7" tvg-name="Anmol Cinema (576p)" tvg-logo="" group-title="Movies",Anmol Cinema (576p)
+https://bdixbd.net/play/b6x7/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b4k2" tvg-name="MTV (India) (396p)" tvg-logo="" group-title="Music",MTV (India) (396p)
+https://bdixbd.net/play/b4k2/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bx4k" tvg-name="Food Food (1080p)" tvg-logo="" group-title="Documentary",Food Food (1080p)
+https://bdixbd.net/play/bx4k/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bwt0" tvg-name="Ayush Next Communication Network (576p)" tvg-logo="" group-title="Others",Ayush Next Communication Network (576p)
+https://bdixbd.net/play/bwt0/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bspb" tvg-name="ZB Cinema (1080p)" tvg-logo="" group-title="Movies",ZB Cinema (1080p)
+https://bdixbd.net/play/bspb/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b5hn" tvg-name="U Bangla (1080p)" tvg-logo="" group-title="Bangla",U Bangla (1080p)
+https://bdixbd.net/play/b5hn/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bcxt" tvg-name="BRTV Kaku Childrens Channel (1080p)" tvg-logo="" group-title="Others",BRTV Kaku Childrens Channel (1080p)
+https://bdixbd.net/play/bcxt/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b4c4" tvg-name="Big Magic (576p)" tvg-logo="" group-title="Indian",Big Magic (576p)
+https://bdixbd.net/play/b4c4/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b6kx" tvg-name="News18 Assam North-East (1080p)" tvg-logo="" group-title="News",News18 Assam North-East (1080p)
+https://bdixbd.net/play/b6kx/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b8g3" tvg-name="Stingray Today's K-Pop (1080p)" tvg-logo="" group-title="Others",Stingray Today's K-Pop (1080p)
+https://bdixbd.net/play/b8g3/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bzlq" tvg-name="Global India (720p)" tvg-logo="" group-title="Others",Global India (720p)
+https://bdixbd.net/play/bzlq/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bdyw" tvg-name="Cartoon Network (Pakistan)" tvg-logo="" group-title="Kids",Cartoon Network (Pakistan)
+https://bdixbd.net/play/bdyw/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bx83" tvg-name="News18 Madhya Pradesh/Chhattisgarh (1080p)" tvg-logo="" group-title="News",News18 Madhya Pradesh/Chhattisgarh (1080p)
+https://bdixbd.net/play/bx83/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bijy" tvg-name="Disney XD (Poland) (576p)" tvg-logo="" group-title="Kids",Disney XD (Poland) (576p)
+https://bdixbd.net/play/bijy/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bkxt" tvg-name="Goldmines Movies (576p)" tvg-logo="" group-title="Movies",Goldmines Movies (576p)
+https://bdixbd.net/play/bkxt/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b4rj" tvg-name="Zee Kannada News (720p)" tvg-logo="" group-title="News",Zee Kannada News (720p)
+https://bdixbd.net/play/b4rj/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b235" tvg-name="One Paschima (400p)" tvg-logo="" group-title="Others",One Paschima (400p)
+https://bdixbd.net/play/b235/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bi3w" tvg-name="Sana Plus (1080p)" tvg-logo="" group-title="Others",Sana Plus (1080p)
+https://bdixbd.net/play/bi3w/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bwpc" tvg-name="CVR Health (576p)" tvg-logo="" group-title="Others",CVR Health (576p)
+https://bdixbd.net/play/bwpc/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bfso" tvg-name="Zingabad (1080p)" tvg-logo="" group-title="Music",Zingabad (1080p)
+https://bdixbd.net/play/bfso/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bn5n" tvg-name="Cartoon Classics" tvg-logo="" group-title="Kids",Cartoon Classics
+https://bdixbd.net/play/bn5n/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bmbo" tvg-name="Anmol Cinema 2 (576p)" tvg-logo="" group-title="Movies",Anmol Cinema 2 (576p)
+https://bdixbd.net/play/bmbo/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bqy4" tvg-name="CNN News 18 (1080p)" tvg-logo="" group-title="News",CNN News 18 (1080p)
+https://bdixbd.net/play/bqy4/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b74g" tvg-name="Zodiak TV (1080p)" tvg-logo="" group-title="Others",Zodiak TV (1080p)
+https://bdixbd.net/play/b74g/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bm83" tvg-name="Aastha Gujarati (720p)" tvg-logo="" group-title="Religious",Aastha Gujarati (720p)
+https://bdixbd.net/play/bm83/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b8co" tvg-name="Oli TV (India) (1080p)" tvg-logo="" group-title="Others",Oli TV (India) (1080p)
+https://bdixbd.net/play/b8co/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bfkz" tvg-name="News18 Marathi (1080p)" tvg-logo="" group-title="News",News18 Marathi (1080p)
+https://bdixbd.net/play/bfkz/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bsuk" tvg-name="Boomerang (United States) (720p)" tvg-logo="" group-title="Kids",Boomerang (United States) (720p)
+https://bdixbd.net/play/bsuk/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bxul" tvg-name="Ananda TV (720p)" tvg-logo="" group-title="Bangla",Ananda TV (720p)
+https://bdixbd.net/play/bxul/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bp1u" tvg-name="News18 Uttar Pradesh Uttarakhand (1080p)" tvg-logo="" group-title="News",News18 Uttar Pradesh Uttarakhand (1080p)
+https://bdixbd.net/play/bp1u/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b8fg" tvg-name="Zee Punjab Haryana Himachal (720p)" tvg-logo="" group-title="Others",Zee Punjab Haryana Himachal (720p)
+https://bdixbd.net/play/b8fg/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b9fu" tvg-name="Asianet Movies (396p)" tvg-logo="" group-title="Movies",Asianet Movies (396p)
+https://bdixbd.net/play/b9fu/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bn5f" tvg-name="NDTV India (1080p)" tvg-logo="" group-title="News",NDTV India (1080p)
+https://bdixbd.net/play/bn5f/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b2fz" tvg-name="Cartoon Network Arabic" tvg-logo="" group-title="Kids",Cartoon Network Arabic
+https://bdixbd.net/play/b2fz/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bm5m" tvg-name="Cartoon Network Latin America South Pacific (576p)" tvg-logo="" group-title="Kids",Cartoon Network Latin America South Pacific (576p)
+https://bdixbd.net/play/bm5m/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b7qr" tvg-name="Nick Jr. (Czech Republic)" tvg-logo="" group-title="News",Nick Jr. (Czech Republic)
+https://bdixbd.net/play/b7qr/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="ba3q" tvg-name="Vanitha TV (576p)" tvg-logo="" group-title="Others",Vanitha TV (576p)
+https://bdixbd.net/play/ba3q/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="beky" tvg-name="Zhejiang Children's Channel" tvg-logo="" group-title="Others",Zhejiang Children's Channel
+https://bdixbd.net/play/beky/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bmu9" tvg-name="Colors Rishtey Americas (396p)" tvg-logo="" group-title="Movies",Colors Rishtey Americas (396p)
+https://bdixbd.net/play/bmu9/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b12g" tvg-name="Qello Concerts by Stingray (1080p)" tvg-logo="" group-title="Others",Qello Concerts by Stingray (1080p)
+https://bdixbd.net/play/b12g/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bxg9" tvg-name="Cula4 (576p) [Not 24/7]" tvg-logo="" group-title="Others",Cula4 (576p) [Not 24/7]
+https://bdixbd.net/play/bxg9/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bev4" tvg-name="Disney Channel Latin America (1080p)" tvg-logo="" group-title="Kids",Disney Channel Latin America (1080p)
+https://bdixbd.net/play/bev4/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="brdn" tvg-name="Malabar Channel Live (720p)" tvg-logo="" group-title="Others",Malabar Channel Live (720p)
+https://bdixbd.net/play/brdn/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b2vb" tvg-name="Nickelodeon Arabia (1080i)" tvg-logo="" group-title="Kids",Nickelodeon Arabia (1080i)
+https://bdixbd.net/play/b2vb/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bukm" tvg-name="7X Music (1080p)" tvg-logo="" group-title="Music",7X Music (1080p)
+https://bdixbd.net/play/bukm/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bdn8" tvg-name="Cartoon Network (United Kingdom) (1080p)" tvg-logo="" group-title="Kids",Cartoon Network (United Kingdom) (1080p)
+https://bdixbd.net/play/bdn8/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b56u" tvg-name="CT Decko (1080p)" tvg-logo="" group-title="Others",CT Decko (1080p)
+https://bdixbd.net/play/b56u/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bd4x" tvg-name="Ayush TV (576p)" tvg-logo="" group-title="Others",Ayush TV (576p)
+https://bdixbd.net/play/bd4x/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bj9w" tvg-name="Cartoon Network CEE Czech Republic" tvg-logo="" group-title="News",Cartoon Network CEE Czech Republic
+https://bdixbd.net/play/bj9w/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b26i" tvg-name="Zee Bharat (720p)" tvg-logo="" group-title="Others",Zee Bharat (720p)
+https://bdixbd.net/play/b26i/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bnh9" tvg-name="Movie Punjab (720p)" tvg-logo="" group-title="Movies",Movie Punjab (720p)
+https://bdixbd.net/play/bnh9/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b6ed" tvg-name="Plim Plim (1080p)" tvg-logo="" group-title="Others",Plim Plim (1080p)
+https://bdixbd.net/play/b6ed/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="baq8" tvg-name="ETV Telugu HD (1080p)" tvg-logo="" group-title="Others",ETV Telugu HD (1080p)
+https://bdixbd.net/play/baq8/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bwl8" tvg-name="Discovery Kids Latin America Colombia (1080p)" tvg-logo="" group-title="Kids",Discovery Kids Latin America Colombia (1080p)
+https://bdixbd.net/play/bwl8/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bxvt" tvg-name="India Daily Live (1080p)" tvg-logo="" group-title="Others",India Daily Live (1080p)
+https://bdixbd.net/play/bxvt/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b5d3" tvg-name="Pitaara (1080p)" tvg-logo="" group-title="Others",Pitaara (1080p)
+https://bdixbd.net/play/b5d3/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b9am" tvg-name="ETV Plus HD (1080p)" tvg-logo="" group-title="Others",ETV Plus HD (1080p)
+https://bdixbd.net/play/b9am/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bllu" tvg-name="Star Jalsha HD (720p)" tvg-logo="" group-title="Bangla",Star Jalsha HD (720p)
+https://bdixbd.net/play/bllu/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b01f" tvg-name="PTC Punjabi HD (1080p)" tvg-logo="" group-title="Others",PTC Punjabi HD (1080p)
+https://bdixbd.net/play/b01f/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bw84" tvg-name="News18 Delhi NCR JK (1080p)" tvg-logo="" group-title="News",News18 Delhi NCR JK (1080p)
+https://bdixbd.net/play/bw84/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="biu0" tvg-name="Stingray The Spa (1080p)" tvg-logo="" group-title="Others",Stingray The Spa (1080p)
+https://bdixbd.net/play/biu0/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="beug" tvg-name="ABP Ananda (1080p)" tvg-logo="" group-title="News",ABP Ananda (1080p)
+https://bdixbd.net/play/beug/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bw2a" tvg-name="Sanskar TV (1080p)" tvg-logo="" group-title="Religious",Sanskar TV (1080p)
+https://bdixbd.net/play/bw2a/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bvkx" tvg-name="Nicktoons Arabia (1080i)" tvg-logo="" group-title="Kids",Nicktoons Arabia (1080i)
+https://bdixbd.net/play/bvkx/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bxdn" tvg-name="Pankh (360p)" tvg-logo="" group-title="Others",Pankh (360p)
+https://bdixbd.net/play/bxdn/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bk6r" tvg-name="Nick Jr. (Hungary)" tvg-logo="" group-title="Kids",Nick Jr. (Hungary)
+https://bdixbd.net/play/bk6r/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bfrc" tvg-name="Carousel +4 (720p)" tvg-logo="" group-title="Others",Carousel +4 (720p)
+https://bdixbd.net/play/bfrc/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bdf1" tvg-name="Hare Krsna Music (1080p)" tvg-logo="" group-title="Music",Hare Krsna Music (1080p)
+https://bdixbd.net/play/bdf1/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bi3n" tvg-name="Minimax (Pakistan) (360p)" tvg-logo="" group-title="Others",Minimax (Pakistan) (360p)
+https://bdixbd.net/play/bi3n/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bmuo" tvg-name="Soneri Cinema (360p)" tvg-logo="" group-title="Movies",Soneri Cinema (360p)
+https://bdixbd.net/play/bmuo/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bb5x" tvg-name="Star Maa Movies HD (720p)" tvg-logo="" group-title="Movies",Star Maa Movies HD (720p)
+https://bdixbd.net/play/bb5x/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="befe" tvg-name="Goldmines (576p)" tvg-logo="" group-title="Others",Goldmines (576p)
+https://bdixbd.net/play/befe/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b4g6" tvg-name="Chikitoonz (1080p)" tvg-logo="" group-title="Others",Chikitoonz (1080p)
+https://bdixbd.net/play/b4g6/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="be3z" tvg-name="Aastha Kannada (720p)" tvg-logo="" group-title="Religious",Aastha Kannada (720p)
+https://bdixbd.net/play/be3z/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b2yt" tvg-name="NK TV Bangla (576p)" tvg-logo="" group-title="Bangla",NK TV Bangla (576p)
+https://bdixbd.net/play/b2yt/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b8pj" tvg-name="Nicktoons (Hungary)" tvg-logo="" group-title="Kids",Nicktoons (Hungary)
+https://bdixbd.net/play/b8pj/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b8fm" tvg-name="Wayanad Vision Plus (720p)" tvg-logo="" group-title="Others",Wayanad Vision Plus (720p)
+https://bdixbd.net/play/b8fm/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b8oz" tvg-name="Minimax (Hungary)" tvg-logo="" group-title="Others",Minimax (Hungary)
+https://bdixbd.net/play/b8oz/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b193" tvg-name="News18 Tamil Nadu (1080p)" tvg-logo="" group-title="News",News18 Tamil Nadu (1080p)
+https://bdixbd.net/play/b193/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bz6q" tvg-name="Sky Kids (720p)" tvg-logo="" group-title="Kids",Sky Kids (720p)
+https://bdixbd.net/play/bz6q/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b4x9" tvg-name="Disney Junior (Poland) (576p)" tvg-logo="" group-title="Kids",Disney Junior (Poland) (576p)
+https://bdixbd.net/play/b4x9/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bqb8" tvg-name="Disney Jr. Latin America (1080p)" tvg-logo="" group-title="Kids",Disney Jr. Latin America (1080p)
+https://bdixbd.net/play/bqb8/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bmk9" tvg-name="Nicktoons (Czech Republic)" tvg-logo="" group-title="News",Nicktoons (Czech Republic)
+https://bdixbd.net/play/bmk9/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b9jq" tvg-name="Nickelodeon (Romania) (576i)" tvg-logo="" group-title="Kids",Nickelodeon (Romania) (576i)
+https://bdixbd.net/play/b9jq/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bpcf" tvg-name="RING" tvg-logo="" group-title="Others",RING
+https://bdixbd.net/play/bpcf/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b3j0" tvg-name="Channel S (Bangladesh) (720p)" tvg-logo="" group-title="Bangla",Channel S (Bangladesh) (720p)
+https://bdixbd.net/play/b3j0/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b7pa" tvg-name="Goldmines 2" tvg-logo="https://bdixbd.net/logos/Goldmines%202.png?v=1796834352616" group-title="Others",Goldmines 2
+https://bdixbd.net/play/b7pa/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b7mh" tvg-name="My TV (Bangladesh) (480p)" tvg-logo="" group-title="Bangla",My TV (Bangladesh) (480p)
+https://bdixbd.net/play/b7mh/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b8x0" tvg-name="Live" tvg-logo="https://bdixbd.net/logos/Live.png?v=1796834319459" group-title="Others",Live
+https://bdixbd.net/play/b8x0/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bby5" tvg-name="Aastha Tamil (480p)" tvg-logo="" group-title="Religious",Aastha Tamil (480p)
+https://bdixbd.net/play/bby5/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bxfd" tvg-name="Disney International HD (1080p)" tvg-logo="" group-title="Kids",Disney International HD (1080p)
+https://bdixbd.net/play/bxfd/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b1ap" tvg-name="Live10" tvg-logo="" group-title="Others",Live10
+https://bdixbd.net/play/b1ap/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b6pc" tvg-name="Channel S" tvg-logo="https://bdixbd.net/logos/Channel%20S.png?v=1796834317880" group-title="Bangla",Channel S
+https://bdixbd.net/play/b6pc/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b6eu" tvg-name="Punjab Plus (1080p)" tvg-logo="" group-title="Others",Punjab Plus (1080p)
+https://bdixbd.net/play/b6eu/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bl0q" tvg-name="UDP 229.2.1.164:3000" tvg-logo="" group-title="Others",UDP 229.2.1.164:3000
+https://bdixbd.net/play/bl0q/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bou9" tvg-name="Goldmines Bollywood" tvg-logo="" group-title="Others",Goldmines Bollywood
+https://bdixbd.net/play/bou9/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="boes" tvg-name="Cartoon Network Latin America South Atlantic (1080p)" tvg-logo="" group-title="Kids",Cartoon Network Latin America South Atlantic (1080p)
+https://bdixbd.net/play/boes/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bnf6" tvg-name="Star Plus" tvg-logo="https://bdixbd.net/logos/Star%20Plus.png?v=1796144506946" group-title="Indian",Star Plus
+https://bdixbd.net/play/bnf6/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="brrd" tvg-name="Zee 24 Ghanta" tvg-logo="" group-title="Others",Zee 24 Ghanta
+https://bdixbd.net/play/brrd/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bwwl" tvg-name="ABP News (1080p)" tvg-logo="" group-title="News",ABP News (1080p)
+https://bdixbd.net/play/bwwl/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b8kk" tvg-name="Ultimate TV (1080p)" tvg-logo="" group-title="Others",Ultimate TV (1080p)
+https://bdixbd.net/play/b8kk/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bfzb" tvg-name="Colors Marathi HD (720p)" tvg-logo="" group-title="Indian",Colors Marathi HD (720p)
+https://bdixbd.net/play/bfzb/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bn6s" tvg-name="Raj Musix Kannada (576p)" tvg-logo="" group-title="Others",Raj Musix Kannada (576p)
+https://bdixbd.net/play/bn6s/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bk86" tvg-name="Stingray DJAZZ (1080p)" tvg-logo="" group-title="Others",Stingray DJAZZ (1080p)
+https://bdixbd.net/play/bk86/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b3vn" tvg-name="Zee Business (1080p)" tvg-logo="" group-title="Others",Zee Business (1080p)
+https://bdixbd.net/play/b3vn/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b8v3" tvg-name="Namma Bangalore (1080p)" tvg-logo="" group-title="Others",Namma Bangalore (1080p)
+https://bdixbd.net/play/b8v3/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="ba7n" tvg-name="ETV Josh (1080p)" tvg-logo="" group-title="Others",ETV Josh (1080p)
+https://bdixbd.net/play/ba7n/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b7xr" tvg-name="Suriya TV (1080p)" tvg-logo="" group-title="Others",Suriya TV (1080p)
+https://bdixbd.net/play/b7xr/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="byvk" tvg-name="Mahaa Max (1080p)" tvg-logo="" group-title="Movies",Mahaa Max (1080p)
+https://bdixbd.net/play/byvk/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bwas" tvg-name="NK TV 24x7 (1080p)" tvg-logo="" group-title="Others",NK TV 24x7 (1080p)
+https://bdixbd.net/play/bwas/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bl5t" tvg-name="Big TV 24x7 (1080p)" tvg-logo="" group-title="Others",Big TV 24x7 (1080p)
+https://bdixbd.net/play/bl5t/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bywg" tvg-name="BSTV (India) (720p)" tvg-logo="" group-title="Others",BSTV (India) (720p)
+https://bdixbd.net/play/bywg/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bzjq" tvg-name="Disney International" tvg-logo="https://bdixbd.net/logos/Disney%20International.png?v=1796144509708" group-title="Kids",Disney International
+https://bdixbd.net/play/bzjq/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bjz2" tvg-name="Bein Xtra" tvg-logo="https://bdixbd.net/logos/Bein%20Xtra.png?v=1797101622637" group-title="Sports",Bein Xtra
+https://bdixbd.net/play/bjz2/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bw71" tvg-name="Enterr10 Bangla" tvg-logo="https://bdixbd.net/logos/Enterr10%20Bangla.png?v=1796144505588" group-title="Bangla",Enterr10 Bangla
+https://bdixbd.net/play/bw71/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="birj" tvg-name="SRK TV" tvg-logo="https://bdixbd.net/logos/SRK%20TV.jpg?v=1796144506160" group-title="Others",SRK TV
+https://bdixbd.net/play/birj/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
 #EXTINF:-1 tvg-id="bspl" tvg-name="Sonic" tvg-logo="https://bdixbd.net/logos/Sonic.jpg?v=1796453448520" group-title="Kids",Sonic
-https://bdixbd.net/play/bspl/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+https://bdixbd.net/play/bspl/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bnw9" tvg-name="Ruposhi Bangla" tvg-logo="https://bdixbd.net/logos/Ruposhi%20Bangla.png?v=1796453448520" group-title="Bangla",Ruposhi Bangla
+https://bdixbd.net/play/bnw9/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b826" tvg-name="Star Sports 2 DL" tvg-logo="https://bdixbd.net/logos/Star%20Sports%202%20DL.jpg?v=1796455607138" group-title="Sports",Star Sports 2 DL
+https://bdixbd.net/play/b826/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bxl0" tvg-name="BanglaTV HD" tvg-logo="https://bdixbd.net/logos/BanglaTV%20HD.png?v=1796834309054" group-title="Bangla",BanglaTV HD
+https://bdixbd.net/play/bxl0/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b88c" tvg-name="Hits" tvg-logo="https://bdixbd.net/logos/Hits.png?v=1796144512404" group-title="Music",Hits
+https://bdixbd.net/play/b88c/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b8dc" tvg-name="UDP 229.2.1.37:3000" tvg-logo="" group-title="Others",UDP 229.2.1.37:3000
+https://bdixbd.net/play/b8dc/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bf0w" tvg-name="Sun Bangla HD" tvg-logo="https://bdixbd.net/logos/Sun%20Bangla%20HD.png?v=1796144511040" group-title="Bangla",Sun Bangla HD
+https://bdixbd.net/play/bf0w/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b7zx" tvg-name="Nick Jr." tvg-logo="https://bdixbd.net/logos/Nick%20Jr..png?v=1796453448520" group-title="Kids",Nick Jr.
+https://bdixbd.net/play/b7zx/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bzpm" tvg-name="ThePapare 2" tvg-logo="https://bdixbd.net/logos/ThePapare%202.png?v=1796144506924" group-title="Sports",ThePapare 2
+https://bdixbd.net/play/bzpm/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bd9n" tvg-name="HITS MOVIES" tvg-logo="https://bdixbd.net/logos/HITS%20MOVIES.png?v=1796144512156" group-title="Music",HITS MOVIES
+https://bdixbd.net/play/bd9n/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bsft" tvg-name="Nickelodeon" tvg-logo="https://bdixbd.net/logos/Nickelodeon.png?v=1796144509419" group-title="Kids",Nickelodeon
+https://bdixbd.net/play/bsft/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bzhm" tvg-name="Pogo" tvg-logo="https://bdixbd.net/logos/Pogo.png?v=1796144509969" group-title="Kids",Pogo
+https://bdixbd.net/play/bzhm/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bnbe" tvg-name="Jalsha Movies HD" tvg-logo="https://bdixbd.net/logos/Jalsha%20Movies%20HD.png?v=1796144513206" group-title="Movies",Jalsha Movies HD
+https://bdixbd.net/play/bnbe/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bqii" tvg-name="Star Sports Select 2 HD" tvg-logo="https://bdixbd.net/logos/Star%20Sports%20Select%202%20HD.png?v=1796144511736" group-title="Sports",Star Sports Select 2 HD
+https://bdixbd.net/play/bqii/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bvg4" tvg-name="Star Sports Select 1 HD" tvg-logo="https://bdixbd.net/logos/Star%20Sports%20Select%201%20HD.png?v=1796144511684" group-title="Sports",Star Sports Select 1 HD
+https://bdixbd.net/play/bvg4/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="befu" tvg-name="Cartoon Network" tvg-logo="https://bdixbd.net/logos/Cartoon%20Network.png?v=1796144507796" group-title="Kids",Cartoon Network
+https://bdixbd.net/play/befu/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
 #EXTINF:-1 tvg-id="btc0" tvg-name="Movies Now HD" tvg-logo="https://bdixbd.net/logos/Movies%20Now%20HD.jpg?v=1796455607136" group-title="Movies",Movies Now HD
-https://bdixbd.net/play/btc0/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+https://bdixbd.net/play/btc0/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bali" tvg-name="Boishakhi TV" tvg-logo="https://bdixbd.net/logos/Boishakhi%20TV.png?v=1796834302255" group-title="Bangla",Boishakhi TV
-https://bdixbd.net/play/bali/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bx4i" tvg-name="Colors HD" tvg-logo="https://bdixbd.net/logos/Colors%20HD.png?v=1796454965612" group-title="Indian",Colors HD
-https://bdixbd.net/play/bx4i/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b0yp" tvg-name="Channel 24HD" tvg-logo="" group-title="News",Channel 24HD
-https://bdixbd.net/play/b0yp/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="be1s" tvg-name="Bein Sport 1" tvg-logo="https://bdixbd.net/logos/Bein%20Sport%202.png?v=1796453448635" group-title="Sports",Bein Sport 1
-https://bdixbd.net/play/be1s/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bt9z" tvg-name="Star Movies Select HD" tvg-logo="https://bdixbd.net/logos/Star%20Movies%20Select%20HD.png?v=1796453448520" group-title="Movies",Star Movies Select HD
-https://bdixbd.net/play/bt9z/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bsc1" tvg-name="BANGLA CINEMA" tvg-logo="https://bdixbd.net/logos/bangla%20cinema.png?v=1796453448636" group-title="Movies",BANGLA CINEMA
-https://bdixbd.net/play/bsc1/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b7tj" tvg-name="STAR Plus HD" tvg-logo="https://bdixbd.net/logos/STAR%20Plus%20HD.png?v=1796144512923" group-title="Indian",STAR Plus HD
-https://bdixbd.net/play/b7tj/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b6l2" tvg-name="Discovery HD" tvg-logo="https://bdixbd.net/logos/Discovery%20HD.png?v=1797099405523" group-title="Documentary",Discovery HD
-https://bdixbd.net/play/b6l2/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b0x4" tvg-name="TEN 5 HD" tvg-logo="https://bdixbd.net/logos/TEN%205%20HD.png?v=1796144511760" group-title="Others",TEN 5 HD
-https://bdixbd.net/play/b0x4/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="b1tp" tvg-name="Star Gold 2 HD" tvg-logo="https://bdixbd.net/logos/Star%20Gold%202%20HD.png?v=1796144511436" group-title="Movies",Star Gold 2 HD
-https://bdixbd.net/play/b1tp/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bkdd" tvg-name="Sony SET HD" tvg-logo="https://bdixbd.net/logos/Sony%20SET%20HD.jpg?v=1796453448521" group-title="Others",Sony SET HD
+https://bdixbd.net/play/bkdd/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
 #EXTINF:-1 tvg-id="bxn6" tvg-name="NEXUS TV" tvg-logo="https://bdixbd.net/logos/NEXUS%20TV.png?v=1796834313914" group-title="Others",NEXUS TV
-https://bdixbd.net/play/bxn6/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+https://bdixbd.net/play/bxn6/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bn1j" tvg-name="Desh TV" tvg-logo="https://bdixbd.net/logos/Desh%20TV.png?v=1796834302498" group-title="Bangla",Desh TV
-https://bdixbd.net/play/bn1j/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bhg2" tvg-name="Colors Infinity HD" tvg-logo="https://bdixbd.net/logos/Colors%20Infinity%20HD.png?v=1796144513640" group-title="Indian",Colors Infinity HD
+https://bdixbd.net/play/bhg2/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bd3e" tvg-name="BTV NEWS HD" tvg-logo="https://bdixbd.net/logos/BTV%20NEWS%20HD.jpg?v=1797011381358" group-title="News",BTV NEWS HD
-https://bdixbd.net/play/bd3e/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bt63" tvg-name="CHANNEL NINE BD" tvg-logo="" group-title="Others",CHANNEL NINE BD
-https://bdixbd.net/play/bt63/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="be59" tvg-name="BTV HD" tvg-logo="https://bdixbd.net/logos/BTV%20HD.png?v=1796834300089" group-title="Bangla",BTV HD
-https://bdixbd.net/play/be59/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bvg8" tvg-name="Mohona TV" tvg-logo="https://bdixbd.net/logos/Mohona%20TV.png?v=1796834303908" group-title="Bangla",Mohona TV
-https://bdixbd.net/play/bvg8/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
-
-#EXTINF:-1 tvg-id="bg64" tvg-name="Eurosport HD" tvg-logo="https://bdixbd.net/logos/Eurosport%20HD.png?v=1796453448522" group-title="Sports",Eurosport HD
-https://bdixbd.net/play/bg64/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b7ub" tvg-name="Colors Bangla HD" tvg-logo="https://bdixbd.net/logos/Colors%20Bangla%20HD.png?v=1796144512937" group-title="Bangla",Colors Bangla HD
+https://bdixbd.net/play/b7ub/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
 #EXTINF:-1 tvg-id="bedi" tvg-name="Star Bangla" tvg-logo="https://bdixbd.net/logos/Star%20Bangla.png?v=1796453448635" group-title="Bangla",Star Bangla
-https://bdixbd.net/play/bedi/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+https://bdixbd.net/play/bedi/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bsc1" tvg-name="BANGLA CINEMA" tvg-logo="https://bdixbd.net/logos/bangla%20cinema.png?v=1796453448636" group-title="Movies",BANGLA CINEMA
+https://bdixbd.net/play/bsc1/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bwje" tvg-name="Sony Sab" tvg-logo="https://bdixbd.net/logos/Sony%20SAB.png?v=1796453448633" group-title="Indian",Sony Sab
+https://bdixbd.net/play/bwje/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bl5k" tvg-name="Animal Planet" tvg-logo="https://bdixbd.net/logos/Animal%20Planet.png?v=1796268269459" group-title="Documentary",Animal Planet
+https://bdixbd.net/play/bl5k/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b59h" tvg-name="Bangla Vision" tvg-logo="https://bdixbd.net/logos/Bangla%20Vision.png?v=1796834312219" group-title="Bangla",Bangla Vision
+https://bdixbd.net/play/b59h/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bis3" tvg-name="Maasranga TV HD" tvg-logo="https://bdixbd.net/logos/Maasranga%20TV%20HD.png?v=1796834304780" group-title="Bangla",Maasranga TV HD
+https://bdixbd.net/play/bis3/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bl17" tvg-name="Channel I HD" tvg-logo="" group-title="Bangla",Channel I HD
+https://bdixbd.net/play/bl17/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bqqy" tvg-name="Star Jalsha HD - Rs 25.00" tvg-logo="https://bdixbd.net/logos/Star%20Jalsha%20HD%20-%20Rs%2025.00.jpg?v=1796455024141" group-title="Bangla",Star Jalsha HD - Rs 25.00
+https://bdixbd.net/play/bqqy/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b8qb" tvg-name="Boishakhi TV" tvg-logo="https://bdixbd.net/logos/Boishakhi%20TV.png?v=1796834302255" group-title="Bangla",Boishakhi TV
+https://bdixbd.net/play/b8qb/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bj15" tvg-name="Disney Jr" tvg-logo="https://bdixbd.net/logos/Disney%20Jr.png?v=1796455265117" group-title="Kids",Disney Jr
+https://bdixbd.net/play/bj15/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bk2f" tvg-name="Star Gold Romance" tvg-logo="https://bdixbd.net/logos/star%20gold%20romance.png?v=1796453448521" group-title="Movies",Star Gold Romance
+https://bdixbd.net/play/bk2f/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bakw" tvg-name="BTV HD" tvg-logo="https://bdixbd.net/logos/BTV%20HD.png?v=1796834300089" group-title="Bangla",BTV HD
+https://bdixbd.net/play/bakw/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b2n8" tvg-name="Eurosport" tvg-logo="https://bdixbd.net/logos/Eurosport%20HD.png?v=1796453448522" group-title="Sports",Eurosport
+https://bdixbd.net/play/b2n8/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
 #EXTINF:-1 tvg-id="bn04" tvg-name="Nat Geo Wild HD" tvg-logo="https://bdixbd.net/logos/Nat%20Geo%20Wild%20HD.png?v=1796268269536" group-title="Documentary",Nat Geo Wild HD
-https://bdixbd.net/play/bn04/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+https://bdixbd.net/play/bn04/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bdfl" tvg-name="SA TV HD" tvg-logo="https://bdixbd.net/logos/SA%20TV%20HD.png?v=1796834306656" group-title="Bangla",SA TV HD
+https://bdixbd.net/play/bdfl/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bsrb" tvg-name="News 24 HD" tvg-logo="https://bdixbd.net/logos/News%2024%20HD.png?v=1796834308085" group-title="News",News 24 HD
+https://bdixbd.net/play/bsrb/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bqak" tvg-name="STar Spor 3" tvg-logo="https://bdixbd.net/logos/STar%20Spor%203.jpg?v=1796455607138" group-title="Others",STar Spor 3
+https://bdixbd.net/play/bqak/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b444" tvg-name="TEN 3" tvg-logo="https://bdixbd.net/logos/TEN%203.png?v=1796144511312" group-title="Sports",TEN 3
+https://bdixbd.net/play/b444/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bx2p" tvg-name="Channel 24HD" tvg-logo="" group-title="News",Channel 24HD
+https://bdixbd.net/play/bx2p/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bgfd" tvg-name="Ananda TV" tvg-logo="https://bdixbd.net/logos/Ananda%20TV.png?v=1796834311651" group-title="Bangla",Ananda TV
+https://bdixbd.net/play/bgfd/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b2d5" tvg-name="BBC World" tvg-logo="https://bdixbd.net/logos/BBC%20World.png?v=1796453448635" group-title="News",BBC World
+https://bdixbd.net/play/b2d5/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bu0z" tvg-name="Sony Sports  Ten 1" tvg-logo="https://bdixbd.net/logos/Sony%20Sports%20Ten%201.png?v=1796144505608" group-title="Sports",Sony Sports  Ten 1
+https://bdixbd.net/play/bu0z/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b7tj" tvg-name="STAR Plus HD" tvg-logo="https://bdixbd.net/logos/STAR%20Plus%20HD.png?v=1796144512923" group-title="Indian",STAR Plus HD
+https://bdixbd.net/play/b7tj/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bpu8" tvg-name="SKYNET SPORTS" tvg-logo="https://bdixbd.net/logos/SKYNET%20SPORTS.png?v=1796144511670" group-title="Sports",SKYNET SPORTS
+https://bdixbd.net/play/bpu8/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bn1j" tvg-name="Desh TV" tvg-logo="https://bdixbd.net/logos/Desh%20TV.png?v=1796834302498" group-title="Bangla",Desh TV
+https://bdixbd.net/play/bn1j/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="brk2" tvg-name="Sony Sports 2" tvg-logo="https://bdixbd.net/logos/Sony%20Sports%202.jpg?v=1796455607138" group-title="Sports",Sony Sports 2
+https://bdixbd.net/play/brk2/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b62l" tvg-name="Sony Pix" tvg-logo="https://bdixbd.net/logos/Sony%20Pix.png?v=1796457063553" group-title="Movies",Sony Pix
+https://bdixbd.net/play/b62l/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bzkc" tvg-name="ITV24" tvg-logo="" group-title="Others",ITV24
+https://bdixbd.net/play/bzkc/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b2x8" tvg-name="Ekushey TV" tvg-logo="https://bdixbd.net/logos/Ekushey%20TV.png?v=1796834300751" group-title="Bangla",Ekushey TV
+https://bdixbd.net/play/b2x8/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
 #EXTINF:-1 tvg-id="bzk2" tvg-name="star gold hd" tvg-logo="https://bdixbd.net/logos/star%20gold%20hd.png?v=1796453448521" group-title="Movies",star gold hd
-https://bdixbd.net/play/bzk2/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+https://bdixbd.net/play/bzk2/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="ba6g" tvg-name="SANGSAD TV HD" tvg-logo="https://bdixbd.net/logos/SANGSAD%20TV%20HD.png?v=1797011382389" group-title="Others",SANGSAD TV HD
-https://bdixbd.net/play/ba6g/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b8sx" tvg-name="Zee TV" tvg-logo="https://bdixbd.net/logos/Zee%20TV.png?v=1796144511383" group-title="Indian",Zee TV
+https://bdixbd.net/play/b8sx/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="baiv" tvg-name="Star Movies HD" tvg-logo="https://bdixbd.net/logos/Star%20Movies%20HD.png?v=1796453448520" group-title="Movies",Star Movies HD
-https://bdixbd.net/play/baiv/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="blui" tvg-name="Hum Sitary" tvg-logo="https://bdixbd.net/logos/Hum%20Sitary.jpg?v=1796455181260" group-title="Pakistani",Hum Sitary
+https://bdixbd.net/play/blui/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bqp1" tvg-name="Bein Sport 2" tvg-logo="https://bdixbd.net/logos/Bein%20Sport%202.png?v=1796453448635" group-title="Sports",Bein Sport 2
-https://bdixbd.net/play/bqp1/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bx4i" tvg-name="Colors HD" tvg-logo="https://bdixbd.net/logos/Colors%20HD.png?v=1796454965612" group-title="Indian",Colors HD
+https://bdixbd.net/play/bx4i/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b3gz" tvg-name="PTV-SPORTS-HD" tvg-logo="https://bdixbd.net/logos/PTV-SPORTS-HD.png?v=1796144504633" group-title="Sports",PTV-SPORTS-HD
-https://bdixbd.net/play/b3gz/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b1tp" tvg-name="Star Gold 2 HD" tvg-logo="https://bdixbd.net/logos/Star%20Gold%202%20HD.png?v=1796144511436" group-title="Movies",Star Gold 2 HD
+https://bdixbd.net/play/b1tp/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
 #EXTINF:-1 tvg-id="b1lz" tvg-name="Unite8 SD1" tvg-logo="https://bdixbd.net/logos/Unite8%20SD1.jpg?v=1796453448635" group-title="Sports",Unite8 SD1
-https://bdixbd.net/play/b1lz/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+https://bdixbd.net/play/b1lz/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b3c3" tvg-name="NEWS24HD" tvg-logo="https://bdixbd.net/logos/News%2024%20HD.png?v=1796834308085" group-title="News",NEWS24HD
-https://bdixbd.net/play/b3c3/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bvg8" tvg-name="Mohona TV" tvg-logo="https://bdixbd.net/logos/Mohona%20TV.png?v=1796834303908" group-title="Bangla",Mohona TV
+https://bdixbd.net/play/bvg8/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b3fm" tvg-name="Bangla Vision" tvg-logo="https://bdixbd.net/logos/Bangla%20Vision.png?v=1796834312219" group-title="Bangla",Bangla Vision
-https://bdixbd.net/play/b3fm/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b164" tvg-name="Discovery Science" tvg-logo="https://bdixbd.net/logos/Discovery%20Science.png?v=1796144514455" group-title="Documentary",Discovery Science
+https://bdixbd.net/play/b164/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bwkj" tvg-name="MYTV HD" tvg-logo="https://bdixbd.net/logos/MYTV%20HD.png?v=1796834302786" group-title="Bangla",MYTV HD
+https://bdixbd.net/play/bwkj/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b3wv" tvg-name="Gazi Tv HD" tvg-logo="https://bdixbd.net/logos/Gazi%20Tv%20HD.png?v=1796365900965" group-title="Sports",Gazi Tv HD
+https://bdixbd.net/play/b3wv/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bt9z" tvg-name="Star Movies Select HD" tvg-logo="https://bdixbd.net/logos/Star%20Movies%20Select%20HD.png?v=1796453448520" group-title="Movies",Star Movies Select HD
+https://bdixbd.net/play/bt9z/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
 #EXTINF:-1 tvg-id="bks3" tvg-name="Zee Bangla HD" tvg-logo="https://bdixbd.net/logos/Zee%20Bangla%20HD.png?v=1796144513194" group-title="Bangla",Zee Bangla HD
-https://bdixbd.net/play/bks3/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+https://bdixbd.net/play/bks3/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bt63" tvg-name="CHANNEL NINE BD" tvg-logo="" group-title="Others",CHANNEL NINE BD
+https://bdixbd.net/play/bt63/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b6l2" tvg-name="Discovery HD" tvg-logo="https://bdixbd.net/logos/Discovery%20HD.png?v=1797099405523" group-title="Documentary",Discovery HD
+https://bdixbd.net/play/b6l2/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bi0h" tvg-name="sun tv tamil" tvg-logo="https://bdixbd.net/logos/sun%20tv%20tamil.jpg?v=1796453448521" group-title="Indian",sun tv tamil
+https://bdixbd.net/play/bi0h/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="ba8x" tvg-name="Star Sports 1 Hindi - Rs 19.00" tvg-logo="https://bdixbd.net/logos/Star%20Sports%201%20Hindi%20-%20Rs%2019.00.jpg?v=1796455607138" group-title="Sports",Star Sports 1 Hindi - Rs 19.00
+https://bdixbd.net/play/ba8x/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bjpl" tvg-name="Travelxp HD" tvg-logo="https://bdixbd.net/logos/Travelxp%20HD.png?v=1796144511301" group-title="Documentary",Travelxp HD
+https://bdixbd.net/play/bjpl/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bk0c" tvg-name="T Sports HD" tvg-logo="https://bdixbd.net/logos/T%20Sports%20HD.png?v=1796365900582" group-title="Sports",T Sports HD
+https://bdixbd.net/play/bk0c/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
 #EXTINF:-1 tvg-id="bbt8" tvg-name="SONY MAX HD - Rs 19.00" tvg-logo="https://bdixbd.net/logos/SONY%20MAX%20HD%20-%20Rs%2019.00.jpg?v=1796455607138" group-title="Movies",SONY MAX HD - Rs 19.00
-https://bdixbd.net/play/bbt8/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+https://bdixbd.net/play/bbt8/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="bspe" tvg-name="asiantvHD" tvg-logo="" group-title="Bangla",asiantvHD
-https://bdixbd.net/play/bspe/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="b0th" tvg-name="SUPER HIT" tvg-logo="https://bdixbd.net/logos/SUPER%20HIT.png?v=1796453448521" group-title="Others",SUPER HIT
+https://bdixbd.net/play/b0th/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
 
-#EXTINF:-1 tvg-id="b501" tvg-name="SA TV HD" tvg-logo="https://bdixbd.net/logos/SA%20TV%20HD.png?v=1796834306656" group-title="Bangla",SA TV HD
-https://bdixbd.net/play/b501/web.m3u8?token=w.1798286284.kVT3G9cJLkP5YqvELlRRdf
+#EXTINF:-1 tvg-id="bkb1" tvg-name="ThePapare 1" tvg-logo="https://bdixbd.net/logos/ThePapare%201.png?v=1796144506687" group-title="Sports",ThePapare 1
+https://bdixbd.net/play/bkb1/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b0x4" tvg-name="TEN 5 HD" tvg-logo="https://bdixbd.net/logos/TEN%205%20HD.png?v=1796144511760" group-title="Others",TEN 5 HD
+https://bdixbd.net/play/b0x4/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="by7c" tvg-name="CNN" tvg-logo="https://bdixbd.net/logos/CNN.png?v=1796144505963" group-title="News",CNN
+https://bdixbd.net/play/by7c/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bqp1" tvg-name="Bein Sport 2" tvg-logo="https://bdixbd.net/logos/Bein%20Sport%202.png?v=1796453448635" group-title="Sports",Bein Sport 2
+https://bdixbd.net/play/bqp1/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bb6y" tvg-name="Zee Cinema HD" tvg-logo="https://bdixbd.net/logos/Zee%20Cinema%20HD.png?v=1796268269317" group-title="Movies",Zee Cinema HD
+https://bdixbd.net/play/bb6y/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="br3a" tvg-name="DBC NEWS" tvg-logo="https://bdixbd.net/logos/DBC%20NEWS.png?v=1796834307135" group-title="News",DBC NEWS
+https://bdixbd.net/play/br3a/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="bvwc" tvg-name="GLOBAL TV HD" tvg-logo="https://bdixbd.net/logos/GLOBAL%20TV%20HD.png?v=1796834313651" group-title="Bangla",GLOBAL TV HD
+https://bdixbd.net/play/bvwc/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
+
+#EXTINF:-1 tvg-id="b10y" tvg-name="asiantvHD" tvg-logo="" group-title="Bangla",asiantvHD
+https://bdixbd.net/play/b10y/web.m3u8?token=w.1798307323.2SKUDZRh1_Yfz8rl0cMK58
